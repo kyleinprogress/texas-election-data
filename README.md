@@ -62,3 +62,44 @@ See `sql/examples.sql` for more queries. For geographic analysis, obtain the mat
 `CNTYVTD` is a text identifier. The parser preserves letter suffixes, internal letters, hyphens, and slashes in source VTD names (for example `4392827A`, `11341A1`, `10903-3`, and `17704/6`). It accepts a three-digit county prefix followed by a four- or five-character VTD name using ASCII letters, digits, hyphens, and slashes; legacy short numeric identifiers are zero-padded to seven characters. TLC documents suffixed VTDs for noncontiguous pieces of precincts in its [VTD documentation](https://data.capitol.texas.gov/dataset/vtds). Suffixes and punctuation are never stripped or merged. Fixture counts are synthetic.
 
 The source listing and example endpoint URLs were verified against the portal, but direct network requests to CKAN/TED could not be tested in the authoring environment. The actual TED response format is unverified; the parser supports flat CSV, JSON record arrays and common JSON wrappers. Unknown formats or column names fail visibly rather than silently dropping records. Inspect `build_issues.json` and add fixtures/adapters for any unexpected resources. The sample tests use supplied data, not live data. Full database integration requires installing DuckDB. Historical VTD values may be geographically allocated and differ from official returns. Reconcile sums against official SOS/county results before publication. Missing candidate counts are not zero. The pipeline does not yet ingest bulk historical ZIPs, shapefiles or population data. No individual voter data is collected.
+
+## Data quality audit
+
+```sh
+uv run txelections audit
+uv run txelections audit 2020_general 2024_general
+uv run txelections audit --reconcile --strict
+```
+
+The audit opens the current DuckDB database read-only and reads the download
+manifests. It writes Markdown, versioned JSON and CSV reports to
+`reports/audit/` by default. `--output PATH` selects a different report and
+reference directory. Checks cover resource completeness, identifiers, duplicate
+keys, counts, turnout, candidate metadata and within-vintage geography mappings.
+
+Results use `PASS`, `INFO`, `WARN`, `FAIL`, `NOT_VERIFIED` and
+`NOT_APPLICABLE`. Severity is independent of status. With `--strict`, critical
+confirmed failures return exit code 1 after export. Missing databases and
+requested elections also return 1. Warnings require investigation and can
+reflect how TLC allocates historical returns, combines precincts or estimates
+turnout. In an incomplete build, statewide coverage can coexist with missing
+local contests. Classifications based on resource titles should be reviewed.
+
+`--reconcile` uses reviewed SOS figures in
+`reports/audit/references/official-totals.csv`. Each row includes election,
+metric, official total, source URL and retrieval date. Statewide registration
+and turnout use the SOS historical statistical series. Contest totals use
+`contest:<resource_id>`, candidate totals use
+`candidate:<resource_id>|<exact source_column>`, and county turnout and
+registration use `county_ballots:<county code>` and
+`county_registered:<county code>`. Cache the source separately and review the
+mapping before adding figures. Unmapped comparisons remain `NOT_VERIFIED`.
+Interpret turnout differences in light of source definitions and reporting
+snapshots. Weighted turnout is total reported ballots divided by total
+registration. Spanish surname turnout is excluded from derived metrics while
+its source field unit remains unverified.
+
+To add a record check, add a SQL predicate and severity to `findings` in
+`src/txelections/audit.py` and exercise it with a synthetic fixture. Keep
+identifier comparisons within vintage and use verified boundary files or
+crosswalks for physical geography comparisons.

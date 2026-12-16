@@ -268,7 +268,16 @@ def main():
             cmd.add_argument('--allow-incomplete',action='store_true',help='build available resources despite failed downloads; record missing resources')
     status_cmd = sub.add_parser('status', help='show cached and published election coverage')
     status_cmd.add_argument('packages', nargs='*')
+    audit_cmd = sub.add_parser('audit', help='audit the published election database')
+    audit_cmd.add_argument('packages', nargs='*')
+    audit_cmd.add_argument('--output', type=Path, default=Path('reports/audit'))
+    audit_cmd.add_argument('--reconcile', action='store_true')
+    audit_cmd.add_argument('--strict', action='store_true')
     args=p.parse_args()
+    if args.command == 'audit':
+        from .audit import audit
+        raise SystemExit(audit(args.data_dir, args.output, args.packages, strict=args.strict,
+                               include_reconciliation=args.reconcile))
     if args.command == 'status':
         status(args.data_dir, args.packages)
         return

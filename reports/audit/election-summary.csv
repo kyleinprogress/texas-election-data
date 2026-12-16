@@ -1,0 +1,5 @@
+election,published,imported,failed,skipped,unsupported,downloaded,download_failed,turnout_rows,registered,ballots,turnout_pct,turnout_counties,vintages,registration_values,turnout_values,result_rows,contests,options,write_in_rows,unclassified_candidate_rows,records,counties,vtds
+2018_general,429,425,4,0,0,425,4,9712,15789044,8401730,53.212405,254,['2024-general'],9712,9712,733851,424,883,1477,1268,743563,254,9712
+2020_general,348,348,0,0,0,348,0,9712,16960107,11355339,66.953227,254,['2024-general'],9712,9712,504797,347,736,10137,2480,514509,254,9712
+2022_general,449,447,2,0,0,447,2,9712,17713365,8143047,45.971203,254,['2024-general'],9712,9712,705826,446,871,22322,3607,715538,254,9712
+2024_general,317,315,2,0,0,315,2,9712,18686517,11460798,61.331911,254,['2024-general'],9712,9712,459086,314,591,40663,542,468798,254,9712

@@ -1,0 +1,48 @@
+election,metric,official,source_url,retrieved_at
+2018_general,registered,15793257,https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures,2026-12-16
+2018_general,ballots,8371655,https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures,2026-12-16
+2020_general,registered,16955519,https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures,2026-12-16
+2020_general,ballots,11315056,https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures,2026-12-16
+2022_general,registered,17672143,https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures,2026-12-16
+2022_general,ballots,8102908,https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures,2026-12-16
+2024_general,registered,18623931,https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures,2026-12-16
+2024_general,ballots,11388674,https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures,2026-12-16
+2018_general,contest:f99458f6-e0a4-465d-83a7-96188163c680,8371655,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:f99458f6-e0a4-465d-83a7-96188163c680|CruzR_18G_U.S. Sen,4260553,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:f99458f6-e0a4-465d-83a7-96188163c680|O'RourkeD_18G_U.S. Sen,4045632,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:f99458f6-e0a4-465d-83a7-96188163c680|DikemanL_18G_U.S. Sen,65470,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,contest:a1151b58-c27f-4bd4-8862-6b296991fa07,8343443,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:a1151b58-c27f-4bd4-8862-6b296991fa07|AbbottR_18G_Governor,4656196,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:a1151b58-c27f-4bd4-8862-6b296991fa07|ValdezD_18G_Governor,3546615,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:a1151b58-c27f-4bd4-8862-6b296991fa07|TippettsL_18G_Governor,140632,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,contest:c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,8292615,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:c35cfcdd-f6b1-4e2f-8270-4484ac00a11c|PaxtonR_18G_Attorney Gen,4193207,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:c35cfcdd-f6b1-4e2f-8270-4484ac00a11c|NelsonD_18G_Attorney Gen,3898098,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:c35cfcdd-f6b1-4e2f-8270-4484ac00a11c|HarrisL_18G_Attorney Gen,201310,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2020_general,contest:b7fe3d1b-fbb1-40c8-b4d2-b86462e0a740,11315056,https://txsos-prod.sos.texas.gov/elections/research-election-data/presidential-election-results,2026-12-16
+2020_general,candidate:b7fe3d1b-fbb1-40c8-b4d2-b86462e0a740|TrumpR_20G_President,5890347,https://txsos-prod.sos.texas.gov/elections/research-election-data/presidential-election-results,2026-12-16
+2020_general,candidate:b7fe3d1b-fbb1-40c8-b4d2-b86462e0a740|BidenD_20G_President,5259126,https://txsos-prod.sos.texas.gov/elections/research-election-data/presidential-election-results,2026-12-16
+2020_general,candidate:b7fe3d1b-fbb1-40c8-b4d2-b86462e0a740|JorgensenL_20G_President,126243,https://txsos-prod.sos.texas.gov/elections/research-election-data/presidential-election-results,2026-12-16
+2020_general,candidate:b7fe3d1b-fbb1-40c8-b4d2-b86462e0a740|HawkinsG_20G_President,33396,https://txsos-prod.sos.texas.gov/elections/research-election-data/presidential-election-results,2026-12-16
+2020_general,candidate:b7fe3d1b-fbb1-40c8-b4d2-b86462e0a740|Write-InW_20G_President,5944,https://txsos-prod.sos.texas.gov/elections/research-election-data/presidential-election-results,2026-12-16
+2018_general,contest:5e6ece88-4edf-42ac-9016-3cfcb6526b74,8305371,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:5e6ece88-4edf-42ac-9016-3cfcb6526b74|PatrickR_18G_Lt. Governor,4260990,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:5e6ece88-4edf-42ac-9016-3cfcb6526b74|CollierD_18G_Lt. Governor,3860865,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2018_general,candidate:5e6ece88-4edf-42ac-9016-3cfcb6526b74|McKennonL_18G_Lt. Governor,183516,https://elections.sos.state.tx.us/elchist331_state.htm,2026-12-16
+2022_general,contest:8af16027-7a9c-482f-a19b-ba0710f4c43b,8102908,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2022_general,candidate:8af16027-7a9c-482f-a19b-ba0710f4c43b|AbbottR_22G_Governor,4437099,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2022_general,candidate:8af16027-7a9c-482f-a19b-ba0710f4c43b|O'RourkeD_22G_Governor,3553656,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2022_general,candidate:8af16027-7a9c-482f-a19b-ba0710f4c43b|TippettsL_22G_Governor,81932,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2022_general,candidate:8af16027-7a9c-482f-a19b-ba0710f4c43b|BarriosG_22G_Governor,28584,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2022_general,candidate:8af16027-7a9c-482f-a19b-ba0710f4c43b|Write-InW_22G_Governor,1637,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2022_general,contest:943abe42-a484-4c0d-9eb5-20db707e2574,8032444,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2022_general,candidate:943abe42-a484-4c0d-9eb5-20db707e2574|PatrickR_22G_Lt. Governor,4317692,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2022_general,candidate:943abe42-a484-4c0d-9eb5-20db707e2574|CollierD_22G_Lt. Governor,3492544,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2022_general,candidate:943abe42-a484-4c0d-9eb5-20db707e2574|SteeleL_22G_Lt. Governor,222208,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,2026-12-16
+2024_general,contest:64baf1b2-8935-481e-b979-96f7b232128c,11388674,https://www.archives.gov/files/electoral-college/2024/ascertainment-texas.pdf#page=2,2026-12-16
+2024_general,candidate:64baf1b2-8935-481e-b979-96f7b232128c|TrumpR_24G_President,6393597,https://www.archives.gov/files/electoral-college/2024/ascertainment-texas.pdf#page=2,2026-12-16
+2024_general,candidate:64baf1b2-8935-481e-b979-96f7b232128c|HarrisD_24G_President,4835250,https://www.archives.gov/files/electoral-college/2024/ascertainment-texas.pdf#page=2,2026-12-16
+2024_general,candidate:64baf1b2-8935-481e-b979-96f7b232128c|OliverL_24G_President,68557,https://www.archives.gov/files/electoral-college/2024/ascertainment-texas.pdf#page=2,2026-12-16
+2024_general,candidate:64baf1b2-8935-481e-b979-96f7b232128c|SteinG_24G_President,82701,https://www.archives.gov/files/electoral-college/2024/ascertainment-texas.pdf#page=2,2026-12-16
+2024_general,candidate:64baf1b2-8935-481e-b979-96f7b232128c|Write-InW_24G_President,8569,https://www.archives.gov/files/electoral-college/2024/ascertainment-texas.pdf#page=2,2026-12-16
+2022_general,county_ballots:201,1107390,https://www.sos.state.tx.us/elections/fad/harris-county-preliminary-findings-report.pdf#page=45,2026-12-16

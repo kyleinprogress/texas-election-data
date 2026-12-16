@@ -1,0 +1,43 @@
+election,contest,votes,ballots_minus_votes,resource_id,null_votes
+2018_general,Attorney General,8289113,112617,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,0
+2018_general,Comptroller,8226756,174974,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,0
+2018_general,Court Of Criminal Appeals Place 7,8177467,224263,e5c5101c-2017-4980-b080-bdf8560e3a7a,0
+2018_general,Court Of Criminal Appeals Place 8,6386457,2015273,68bb1ea1-4cf1-4b4d-b1a0-8e5436116324,0
+2018_general,Court Of Criminal Appeals Presiding,8208619,193111,d7d79b11-4ecc-467b-a6a8-d599125d5e37,0
+2018_general,Governor,8341613,60117,a1151b58-c27f-4bd4-8862-6b296991fa07,0
+2018_general,Justice Of The Supreme Court Place 2,8205787,195943,40992362-6c91-4267-9b4f-4a8e9bbdcf86,0
+2018_general,Justice Of The Supreme Court Place 4,8190231,211499,e415e5f2-c457-46c5-9f4b-93ebe9945965,0
+2018_general,Justice Of The Supreme Court Place 6,8198794,202936,8d558c84-56e9-4790-b0d2-59c73a482fc0,0
+2018_general,Lt. Governor,8303519,98211,5e6ece88-4edf-42ac-9016-3cfcb6526b74,0
+2018_general,Railroad Commissioner 1,8225034,176696,d42dd149-6d33-46d4-8fe1-fde7b15e5431,0
+2018_general,U.S. Senator,8369175,32555,f99458f6-e0a4-465d-83a7-96188163c680,0
+2020_general,Chief Justice Supreme Court,10995336,360003,1144ad06-808d-4709-8321-80ea519e0e64,0
+2020_general,Court Of Criminal Appeals Place 3,10915394,439945,c6133391-772d-4a33-8c47-e9bd8205a6ce,0
+2020_general,Court Of Criminal Appeals Place 4,10895810,459529,eb83baea-3a06-40dc-b483-9d785e910349,0
+2020_general,Court Of Criminal Appeals Place 9,10876337,479002,7be4c26e-7d0c-4e50-a446-c0370e005d9c,0
+2020_general,Justice Of The Supreme Court Place 6,10951480,403859,13553cac-0950-411d-b093-c22c5822b5dd,0
+2020_general,Justice Of The Supreme Court Place 7,10959329,396010,b3b4c33c-305e-49a8-b724-0fbf4eadfc58,0
+2020_general,Justice Of The Supreme Court Place 8,10946066,409273,05985e36-5613-481f-b261-d7cf4a90250b,0
+2020_general,President Vice-President,11317052,38287,b7fe3d1b-fbb1-40c8-b4d2-b86462e0a740,0
+2020_general,Railroad Commissioner 1,10998326,357013,cadbe0d1-2994-46d5-b90b-d98908f09010,0
+2020_general,U.S. Senator,11140328,215011,b8e0c4da-2257-40ab-8efe-a873286bf082,0
+2022_general,Attorney General,8010903,132144,cef5e842-a657-4905-9eaa-d4a8c618045c,0
+2022_general,Comptroller,7974575,168472,d123b997-1691-4ca1-b9c0-0642489edb9b,0
+2022_general,Court Of Criminal Appeals Place 2,0,8143047,c1633888-9c1b-401f-aefe-4a026d588d32,0
+2022_general,Court Of Criminal Appeals Place 5,7927645,215402,26bb4bb4-8ff2-45ea-9c83-c497ccd9d1b4,0
+2022_general,Court Of Criminal Appeals Place 6,7911272,231775,ccef3469-97f3-451b-ac8e-96c54c5bb2fa,0
+2022_general,Governor,8106768,36279,8af16027-7a9c-482f-a19b-ba0710f4c43b,0
+2022_general,Justice Of The Supreme Court Place 3,7958720,184327,d8c134c2-399f-4e93-836d-59b33085fda8,0
+2022_general,Justice Of The Supreme Court Place 5,7938162,204885,1d108280-b355-4fab-a3f7-5db29fc4451d,0
+2022_general,Justice Of The Supreme Court Place 9,7934075,208972,3fb82670-03f6-49cc-8792-c8f0982c0a3f,0
+2022_general,Lt. Governor,8033629,109418,943abe42-a484-4c0d-9eb5-20db707e2574,0
+2022_general,Railroad Commissioner 1,7949642,193405,ea91f730-db59-4727-bc4c-a3fd7b644c26,0
+2024_general,Court Of Criminal Appeals Place 7,10867730,593068,df6e420f-47a8-406e-a115-53f6a1527524,0
+2024_general,Court Of Criminal Appeals Place 8,10846460,614338,803394ca-dcd2-4d66-a304-53bb91bccbc6,0
+2024_general,Court Of Criminal Appeals Presiding,10889244,571554,1f95c660-65a4-4a6c-8149-6a171539eb4b,0
+2024_general,Justice Of The Supreme Court Place 2,10944139,516659,0ee8e5cf-aba8-40dc-a784-a30f5d850770,0
+2024_general,Justice Of The Supreme Court Place 4,10913037,547761,4fd87587-c1a6-4c00-a33e-6c99ca66c3a3,0
+2024_general,Justice Of The Supreme Court Place 6,10925829,534969,1953f211-b5af-4904-a587-03ce1993219a,0
+2024_general,President Vice-President,11404528,56270,64baf1b2-8935-481e-b979-96f7b232128c,0
+2024_general,Railroad Commissioner 1,10967196,493602,a256882c-88bf-47b0-a6ec-1392ff639e1e,0
+2024_general,U.S. Senator,11290233,170565,de57af43-70b6-4d1a-9141-8aa03ad7daf1,0
