@@ -62,17 +62,17 @@ def download(root, package, refresh=False, delay=1.0, allow_incomplete=False):
                         for chunk in response.iter_content(1024*1024): f.write(chunk)
                     if not tmp.stat().st_size: raise ValueError('Empty response')
                     tmp.replace(path)
-                print('Downloaded:', resource['name'])
-            else: print('Cached:', resource['name'])
+                print(f'Downloaded: [{package}]', resource['name'])
+            else: print(f'Cached: [{package}]', resource['name'])
             manifest.append({'id':rid,'name':resource['name'],'url':url,'file':path.name,'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'bytes':path.stat().st_size})
         except Exception as exc:
             failures.append({'id':rid,'name':resource['name'],'error':str(exc)})
-            print('FAILED:',resource['name'],exc)
+            print(f'FAILED: [{package}]', resource['name'],exc)
     write_json(folder/'manifest.json', {'package':package,'checked_at':datetime.now(timezone.utc).isoformat(),'resources':manifest,'failures':failures})
     if failures:
         if not allow_incomplete:
             raise RuntimeError(f'{len(failures)} downloads failed; rerun to retry')
-        print(f'WARNING: {len(failures)} downloads failed; continuing with incomplete data')
+        print(f'WARNING: [{package}] {len(failures)} downloads failed; continuing with incomplete data')
 
 def read_rows(path):
     text = path.read_bytes().decode('utf-8-sig')
@@ -146,17 +146,32 @@ def build(root, packages, vintage, allow_incomplete=False):
     missing=[]
     try:
         db.execute(SCHEMA)
+        db.execute('''CREATE TABLE import_manifest (
+            election_id VARCHAR, resource_id VARCHAR, resource_name VARCHAR,
+            source_url VARCHAR, status VARCHAR, error_message VARCHAR,
+            row_count BIGINT, checksum VARCHAR, imported_at TIMESTAMPTZ,
+            attempt_count BIGINT, resource_type VARCHAR, failure_stage VARCHAR,
+            PRIMARY KEY (election_id, resource_id)
+        )''')
+        imported_at = datetime.now(timezone.utc)
         db.execute('CREATE TABLE build_issues (package VARCHAR, resource_id VARCHAR, resource VARCHAR, stage VARCHAR, error VARCHAR)')
         for package in packages:
             folder=root/'raw'/package
             manifest=json.loads((folder/'manifest.json').read_text())
             if manifest['failures'] and not allow_incomplete:
                 raise ValueError(f'Incomplete downloads: {package}; use --allow-incomplete to build available resources')
+            package_path = folder/'package.json'
+            metadata = json.loads(package_path.read_text()) if package_path.exists() else {}
+            urls = {resource['id']: resource.get('url') for resource in metadata.get('resources', [])}
             for failure in manifest['failures']:
+                db.execute('INSERT INTO import_manifest VALUES (?,?,?,?,?,?,?,?,?,?,?,?)', [
+                    package, failure['id'], failure['name'], urls.get(failure['id']),
+                    'failed', failure['error'], 0, None, None, None, None, 'download',
+                ])
                 issue = {'package':package,'resource_id':failure['id'],'resource':failure['name'],'stage':'download','error':failure['error']}
                 missing.append(issue)
                 db.execute('INSERT INTO build_issues VALUES (?,?,?,?,?)', list(issue.values()))
-                print('WARNING: Missing download:', package, failure['name'])
+                print(f'WARNING: Missing download: [{package}]', failure['name'])
             for resource in manifest['resources']:
                 try:
                     path=folder/resource['file']
@@ -164,10 +179,15 @@ def build(root, packages, vintage, allow_incomplete=False):
                     t,v=normalize(read_rows(path),package,resource,vintage)
                     if t: db.executemany('INSERT INTO turnout VALUES (?,?,?,?,?,?,?,?,?)',t)
                     if v: db.executemany('INSERT INTO results VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',v)
-                    print('Imported:',resource['name'],len(t)+len(v))
+                    db.execute('INSERT INTO import_manifest VALUES (?,?,?,?,?,?,?,?,?,?,?,?)', [
+                        package, resource['id'], resource['name'], resource.get('url') or urls.get(resource['id']),
+                        'imported', None, len(t)+len(v), resource['sha256'], imported_at,
+                        None, 'turnout' if t else 'results', None,
+                    ])
+                    print(f'Imported: [{package}]', resource['name'], len(t)+len(v))
                 except Exception as exc:
                     issues.append({'package':package,'resource':resource['name'],'error':str(exc)})
-                    print('FAILED:',resource['name'],exc)
+                    print(f'FAILED: [{package}]', resource['name'], exc)
         write_json(out/'build_issues.json',missing + issues)
         if issues: raise RuntimeError('Build incomplete; see build_issues.json. Existing database preserved.')
         for table in ('turnout','results'):
@@ -177,6 +197,56 @@ def build(root, packages, vintage, allow_incomplete=False):
     temp.replace(out/'elections.duckdb')
     if missing:
         print(f'WARNING: Built incomplete dataset; {len(missing)} missing resources. See build_issues.json or query build_issues in DuckDB.')
+
+def status(root, packages):
+    import duckdb
+
+    cache = {path.parent.name: path for path in (root/'raw').glob('*/manifest.json')}
+    processed = root/'processed'
+    database = processed/'elections.duckdb'
+    published = {}
+    legacy = set()
+    if database.exists():
+        with duckdb.connect(str(database), read_only=True) as db:
+            tables = {name for (name,) in db.execute('SHOW TABLES').fetchall()}
+            if 'import_manifest' in tables:
+                for election, name, state, error in db.execute(
+                    'SELECT election_id, resource_name, status, error_message FROM import_manifest ORDER BY resource_name'
+                ).fetchall():
+                    published.setdefault(election, []).append((name, state, error))
+            else:
+                legacy.update(election for (election,) in db.execute(
+                    'SELECT package FROM turnout UNION SELECT package FROM results'
+                ).fetchall())
+
+    report = processed/'build_issues.json'
+    issues = json.loads(report.read_text()) if report.exists() else []
+    for package in packages or sorted(cache.keys() | published.keys() | legacy):
+        print(package)
+        if package in cache:
+            manifest = json.loads(cache[package].read_text())
+            print(f"  Cache: {len(manifest['resources'])} available, {len(manifest['failures'])} failed")
+            if packages:
+                for failure in manifest['failures']:
+                    print(f"    {failure['name']}: {failure['error']}")
+        else:
+            print('  Cache: no download manifest')
+        if package in published:
+            rows = published[package]
+            imported = sum(state == 'imported' for _, state, _ in rows)
+            print(f'  Published: {imported}/{len(rows)} resources imported')
+            if packages:
+                for name, state, error in rows:
+                    if state != 'imported':
+                        print(f'    {name}: {state} ({error})')
+        elif package in legacy:
+            print('  Published: legacy build, resource coverage unknown')
+        else:
+            print('  Published: absent')
+        for issue in issues:
+            if issue['package'] == package and issue.get('stage') != 'download':
+                print(f"  Build issue: {issue['resource']}: {issue['error']}")
+
 
 def delay_seconds(value):
     seconds = float(value)
@@ -196,12 +266,17 @@ def main():
         if name in ('build','sync'):
             cmd.add_argument('--vintage',default='2024-general')
             cmd.add_argument('--allow-incomplete',action='store_true',help='build available resources despite failed downloads; record missing resources')
+    status_cmd = sub.add_parser('status', help='show cached and published election coverage')
+    status_cmd.add_argument('packages', nargs='*')
     args=p.parse_args()
+    if args.command == 'status':
+        status(args.data_dir, args.packages)
+        return
     if args.command=='discover':
         for pkg in args.packages:
             meta=discover(session(),pkg)
             print(pkg,len(meta['resources']),'resources')
-            for r in meta['resources']: print(r['name'],r['url'])
+            for r in meta['resources']: print(f'[{pkg}]', r['name'], r['url'])
     if args.command in ('download','sync'):
         for pkg in args.packages:
             download(args.data_dir,pkg,args.refresh,delay=args.delay,allow_incomplete=args.command=='sync' and args.allow_incomplete)

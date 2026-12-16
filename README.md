@@ -25,6 +25,18 @@ uv run txelections build 2024_general --allow-incomplete
 
 Partial builds print warnings and record every missing resource and its download error in `data/processed/build_issues.json` and the DuckDB `build_issues` table (`SELECT * FROM build_issues`). These omissions also apply to the exported Parquet files, so retain the issues report with those exports. The flag permits missing downloads only; checksum, parsing, and duplicate-key errors still prevent publication. A later successful rebuild clears the missing-resource records. Partial builds replace the previous database and exports just like complete builds.
 
+## Import status
+
+Run `uv run txelections status` to compare cached downloads with the current
+DuckDB build across elections. Pass an election package such as
+`uv run txelections status 2024_general` to see individual failures.
+
+New builds include an `import_manifest` table with resource IDs, source URLs,
+import outcomes, normalized row counts, and checksums. Existing databases
+report legacy coverage until rebuilt. Attempt counts are currently unknown.
+Status reports import coverage. Required contest coverage and reconciliation
+against official totals are separate from this report.
+
 ## Sources and geography
 
 Downloads pause for one second before each resource request by default. Set `--delay SECONDS` on `download` or `sync` to change this (fractional seconds are supported; `0` disables the pause). Cached files do not incur a delay. Transient HTTP errors still use the existing retry backoff. After a failed run, rerun without `--refresh` to keep completed downloads and retry missing files. A delay can reduce request pressure, but cannot guarantee that the source server will stop returning 500 errors.

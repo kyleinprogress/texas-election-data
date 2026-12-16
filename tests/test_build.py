@@ -80,3 +80,21 @@ def test_build_preserves_text_vtd_identifiers(tmp_path):
     with duckdb.connect(str(tmp_path / 'processed' / 'elections.duckdb')) as db:
         assert db.sql('SELECT count(DISTINCT cntyvtd), sum(votes) FROM results').fetchone() == (12, 780)
         assert db.sql("SELECT cntyvtd FROM results WHERE cntyvtd LIKE '387%' ORDER BY cntyvtd").fetchall() == [('38702-1A',), ('38702-1B',)]
+
+
+def test_status_distinguishes_cache_and_publication(cached_package, capsys):
+    cli.status(cached_package, ['2024_general'])
+    assert 'Published: absent' in capsys.readouterr().out
+
+    cli.build(cached_package, ['2024_general'], '2024-general', allow_incomplete=True)
+    cli.status(cached_package, ['2024_general'])
+    output = capsys.readouterr().out
+    assert 'Cache: 1 available, 1 failed' in output
+    assert 'Published: 1/2 resources imported' in output
+    assert 'District Judge: failed (HTTP 500)' in output
+
+    database = cached_package / 'processed' / 'elections.duckdb'
+    with duckdb.connect(str(database), read_only=True) as db:
+        assert db.sql('SELECT status, row_count FROM import_manifest ORDER BY resource_id').fetchall() == [
+            ('failed', 0), ('imported', 1),
+        ]
