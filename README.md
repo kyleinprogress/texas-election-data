@@ -8,13 +8,27 @@ Install uv (https://docs.astral.sh/uv/), then:
 uv sync
 uv run txelections discover 2024_general
 uv run txelections sync 2024_general
+uv run txelections sync 2024_general --delay 3
 uv run txelections sync 2022_general 2024_general
 uv run pytest
 ```
 
 `discover` lists every CKAN resource, including district races, without hardcoding race IDs. `download` caches raw payloads by resource ID, plus metadata and SHA-256 manifest. `build` rebuilds DuckDB and Parquet from cached files. `sync` does both; `--refresh` re-fetches cached payloads. Run from repo root. Override the data directory with `--data-dir PATH` before the subcommand. A build replaces the previous database with the selected packages, not an incremental append.
 
+By default, failed downloads stop `sync` before the build, and `build` rejects incomplete manifests. To build available data when some source downloads fail:
+
+```sh
+uv run txelections sync 2024_general --delay 3 --allow-incomplete
+# Build the existing cache without retrying downloads:
+uv run txelections build 2024_general --allow-incomplete
+```
+
+Partial builds print warnings and record every missing resource and its download error in `data/processed/build_issues.json` and the DuckDB `build_issues` table (`SELECT * FROM build_issues`). These omissions also apply to the exported Parquet files, so retain the issues report with those exports. The flag permits missing downloads only; checksum, parsing, and duplicate-key errors still prevent publication. A later successful rebuild clears the missing-resource records. Partial builds replace the previous database and exports just like complete builds.
+
 ## Sources and geography
+
+Downloads pause for one second before each resource request by default. Set `--delay SECONDS` on `download` or `sync` to change this (fractional seconds are supported; `0` disables the pause). Cached files do not incur a delay. Transient HTTP errors still use the existing retry backoff. After a failed run, rerun without `--refresh` to keep completed downloads and retry missing files. A delay can reduce request pressure, but cannot guarantee that the source server will stop returning 500 errors.
+
 - https://data.capitol.texas.gov/dataset/2024_general
 - https://data.capitol.texas.gov/dataset/2022_general
 - https://data.capitol.texas.gov/topic/about/elections
@@ -33,4 +47,6 @@ uv run python -c "import duckdb; print(duckdb.connect('data/processed/elections.
 See `sql/examples.sql` for more queries. For geographic analysis, obtain the matching VTD shapefile and join on VTDKEY within vintage. GIS ingestion is not implemented yet.
 
 ## Validation and limitations
+`CNTYVTD` is a text identifier. The parser preserves letter suffixes, internal letters, hyphens, and slashes in source VTD names (for example `4392827A`, `11341A1`, `10903-3`, and `17704/6`). It accepts a three-digit county prefix followed by a four- or five-character VTD name using ASCII letters, digits, hyphens, and slashes; legacy short numeric identifiers are zero-padded to seven characters. TLC documents suffixed VTDs for noncontiguous pieces of precincts in its [VTD documentation](https://data.capitol.texas.gov/dataset/vtds). Suffixes and punctuation are never stripped or merged. Fixture counts are synthetic.
+
 The source listing and example endpoint URLs were verified against the portal, but direct network requests to CKAN/TED could not be tested in the authoring environment. The actual TED response format is unverified; the parser supports flat CSV, JSON record arrays and common JSON wrappers. Unknown formats or column names fail visibly rather than silently dropping records. Inspect `build_issues.json` and add fixtures/adapters for any unexpected resources. The sample tests use supplied data, not live data. Full database integration requires installing DuckDB. Historical VTD values may be geographically allocated and differ from official returns. Reconcile sums against official SOS/county results before publication. Missing candidate counts are not zero. The pipeline does not yet ingest bulk historical ZIPs, shapefiles or population data. No individual voter data is collected.
