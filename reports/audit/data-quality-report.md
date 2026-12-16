@@ -54,6 +54,21 @@ County figures and statewide ballot-minus-vote differences are in the supporting
 - 2024_general · **WARN** · Candidate labels shared by multiple source columns in a contest (1)
 - 2024_general · **WARN** · Contest-VTD vote totals exceeding linked ballots (20)
 
+## Raw TLC comparison
+
+Checksum and record comparison outcomes: {'PASS': 1535}.
+See turnout-flags.csv for affected VTDs and outlier-counties.csv for concentration.
+- 2018_general · ballots_over_registration · 28 flags, 455 summed excess, maximum 377, 22 of size 1–3, 28 confirmed in raw files.
+- 2018_general · contest_over_ballots · 763 flags, 2450 summed excess, maximum 41, 535 of size 1–3, 763 confirmed in raw files.
+- 2020_general · ballots_over_registration · 18 flags, 3288 summed excess, maximum 1972, 7 of size 1–3, 18 confirmed in raw files.
+- 2020_general · contest_over_ballots · 1 flags, 6 summed excess, maximum 6, 0 of size 1–3, 1 confirmed in raw files.
+- 2022_general · ballots_over_registration · 9 flags, 13 summed excess, maximum 4, 8 of size 1–3, 9 confirmed in raw files.
+- 2022_general · contest_over_ballots · 3 flags, 9 summed excess, maximum 6, 2 of size 1–3, 3 confirmed in raw files.
+- 2024_general · ballots_over_registration · 11 flags, 11 summed excess, maximum 1, 11 of size 1–3, 11 confirmed in raw files.
+- 2024_general · contest_over_ballots · 20 flags, 3101 summed excess, maximum 363, 6 of size 1–3, 20 confirmed in raw files.
+
+Contest excesses sum across contest/VTD pairs and are not unique ballots.
+
 ## Official reconciliation
 
 - 2018_general · registered · WARN · official 15793257, imported 15789044, absolute difference 4213 · https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures

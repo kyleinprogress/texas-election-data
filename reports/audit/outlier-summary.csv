@@ -1,0 +1,9 @@
+election,flag,records,excess,maximum,one_to_three,raw_confirmed,recurring_vtds
+2018_general,ballots_over_registration,28,455,377,22,28,3
+2018_general,contest_over_ballots,763,2450,41,535,763,0
+2020_general,ballots_over_registration,18,3288,1972,7,18,0
+2020_general,contest_over_ballots,1,6,6,0,1,1
+2022_general,ballots_over_registration,9,13,4,8,9,0
+2022_general,contest_over_ballots,3,9,6,2,3,1
+2024_general,ballots_over_registration,11,11,1,11,11,3
+2024_general,contest_over_ballots,20,3101,363,6,20,1

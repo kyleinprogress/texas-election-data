@@ -99,3 +99,22 @@ def test_provenance_mapped_reconciliation(database, tmp_path):
     rows = json.loads((out/'data-quality-report.json').read_text())['reconciliation']
     assert {r['metric']: r['status'] for r in rows}['registered'] == 'PASS'
     assert next(r for r in rows if r['metric'].startswith('candidate:'))['difference'] == 1
+
+
+def test_raw_comparison_detects_changed_votes(database, tmp_path):
+    import hashlib
+
+    source = tmp_path/'raw'/'a'/'r.raw'
+    source.parent.mkdir(parents=True)
+    source.write_text('CNTYVTD,VTDKEY,ExampleD_24G_Gov\n10001,1,59\n')
+    with duckdb.connect(str(database)) as db:
+        db.execute("UPDATE import_manifest SET checksum=? WHERE election_id='a' AND resource_id='r'",
+                   [hashlib.sha256(source.read_bytes()).hexdigest()])
+        db.execute("ALTER TABLE import_manifest ADD COLUMN resource_type VARCHAR DEFAULT 'results'")
+        db.execute("UPDATE results SET votes=60 WHERE package='a'")
+    out = tmp_path/'report'
+    assert audit(tmp_path, out, ['a'], strict=True, compare_raw=True) == 1
+    rows = json.loads((out/'data-quality-report.json').read_text())['source_comparison']
+    result = next(row for row in rows if row['resource_id'] == 'r')
+    assert (result['status'], result['raw_only'], result['published_only']) == ('FAIL', 1, 1)
+    assert next(row for row in rows if row['resource_id'] == 't')['status'] == 'NOT_VERIFIED'

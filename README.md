@@ -103,3 +103,14 @@ To add a record check, add a SQL predicate and severity to `findings` in
 `src/txelections/audit.py` and exercise it with a synthetic fixture. Keep
 identifier comparisons within vintage and use verified boundary files or
 crosswalks for physical geography comparisons.
+
+Use `uv run txelections audit --reconcile --strict --compare-raw` to also
+compare every published resource with its cached TLC records. This checks the
+published checksum and compares record multisets, preserving duplicate
+multiplicity, candidate column names, geography identifiers, and null counts.
+It reads one resource at a time and leaves the cache and database intact.
+The reconciliation CSV includes the raw TLC total when the underlying records
+match exactly. `turnout-flags.csv` identifies affected VTDs and contests, and
+the outlier CSVs summarize magnitude, county concentration, and recurrence.
+[Source discrepancy findings](reports/audit/source-discrepancies.md) document
+the current four-election comparison.

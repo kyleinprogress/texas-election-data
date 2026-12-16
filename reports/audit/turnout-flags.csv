@@ -1,0 +1,854 @@
+election,flag,county,vtdkey,cntyvtd,excess,raw_confirmed,vintage,resource_id,observed,comparison,resource_name,elections_affected
+2018_general,ballots_over_registration,157,3771,1574002,377,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,1009,632,Voter Data,1
+2018_general,ballots_over_registration,113,2565,1133111,15,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,26,11,Voter Data,1
+2018_general,ballots_over_registration,439,8039,4391445,11,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,56,45,Voter Data,1
+2018_general,ballots_over_registration,113,2783,1134118,6,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,7,1,Voter Data,1
+2018_general,ballots_over_registration,029,765,0293156,4,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,17,13,Voter Data,1
+2018_general,ballots_over_registration,029,952,0294138,4,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,4,0,Voter Data,1
+2018_general,ballots_over_registration,029,545,0292129,3,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,3,0,Voter Data,1
+2018_general,ballots_over_registration,113,2311,1132113,3,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,8,5,Voter Data,1
+2018_general,ballots_over_registration,439,8028,4391424,3,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,17,14,Voter Data,1
+2018_general,ballots_over_registration,439,8032,4391434,3,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,3,0,Voter Data,2
+2018_general,ballots_over_registration,439,8127,4392002,3,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,3,0,Voter Data,1
+2018_general,ballots_over_registration,029,525,0292109,2,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,3,1,Voter Data,1
+2018_general,ballots_over_registration,029,532,0292116,2,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,2,0,Voter Data,1
+2018_general,ballots_over_registration,029,718,0293111,2,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,2,0,Voter Data,1
+2018_general,ballots_over_registration,029,785,0293176,2,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,38,36,Voter Data,1
+2018_general,ballots_over_registration,029,788,0293179,2,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,2,0,Voter Data,2
+2018_general,ballots_over_registration,439,8433,4393566,2,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,2,0,Voter Data,1
+2018_general,ballots_over_registration,029,571,0292155,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,1,0,Voter Data,1
+2018_general,ballots_over_registration,029,611,0293004,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,1,0,Voter Data,1
+2018_general,ballots_over_registration,029,780,0293171,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,1,0,Voter Data,1
+2018_general,ballots_over_registration,029,795,0293186,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,1,0,Voter Data,1
+2018_general,ballots_over_registration,029,996,0294182,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,1,0,Voter Data,1
+2018_general,ballots_over_registration,029,999,0294185,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,2,1,Voter Data,1
+2018_general,ballots_over_registration,029,1002,0294188,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,1,0,Voter Data,1
+2018_general,ballots_over_registration,113,2567,1133113,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,5,4,Voter Data,1
+2018_general,ballots_over_registration,113,2842,1134537,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,5,4,Voter Data,1
+2018_general,ballots_over_registration,439,8451,4393653,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,1,0,Voter Data,1
+2018_general,ballots_over_registration,439,8636,4394604,1,True,2024-general,dacc330c-305c-4a76-b0f3-20169e30496f,5,4,Voter Data,2
+2018_general,contest_over_ballots,115,2916,1150001,41,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,536,495,U.S. Senator,1
+2018_general,contest_over_ballots,115,2916,1150001,39,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,534,495,Governor,1
+2018_general,contest_over_ballots,115,2916,1150001,29,True,2024-general,3dd2ab9b-6037-410d-858b-04c8f4ba4476,524,495,U.S. Representative District 11,1
+2018_general,contest_over_ballots,115,2916,1150001,25,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,520,495,Lt. Governor,1
+2018_general,contest_over_ballots,115,2916,1150001,23,True,2024-general,13bd7a28-1451-451f-87c0-834d051a9d49,518,495,State Representative District 82,1
+2018_general,contest_over_ballots,115,2916,1150001,23,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,518,495,Attorney General,1
+2018_general,contest_over_ballots,115,2916,1150001,20,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,515,495,Agriculture Commissioner,1
+2018_general,contest_over_ballots,171,3967,1710012,20,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1418,1398,Governor,1
+2018_general,contest_over_ballots,115,2916,1150001,19,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,514,495,Land Commissioner,1
+2018_general,contest_over_ballots,115,2916,1150001,19,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,514,495,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,207,5441,2070002,19,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,312,293,Lt. Governor,1
+2018_general,contest_over_ballots,115,2916,1150001,18,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,513,495,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,115,2916,1150001,18,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,513,495,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,115,2916,1150001,17,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,512,495,Comptroller,1
+2018_general,contest_over_ballots,455,9084,4550002,17,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,380,363,Governor,1
+2018_general,contest_over_ballots,115,2916,1150001,16,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,511,495,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,115,2916,1150001,16,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,511,495,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,207,5441,2070002,16,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,309,293,Attorney General,1
+2018_general,contest_over_ballots,207,5441,2070002,16,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,309,293,U.S. Senator,1
+2018_general,contest_over_ballots,227,5931,2270034,16,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,612,596,U.S. Senator,1
+2018_general,contest_over_ballots,115,2916,1150001,14,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,509,495,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,207,5441,2070002,14,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,307,293,Governor,1
+2018_general,contest_over_ballots,455,9084,4550002,14,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,377,363,U.S. Senator,1
+2018_general,contest_over_ballots,087,1887,0870201,13,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,158,145,Lt. Governor,1
+2018_general,contest_over_ballots,087,1887,0870201,13,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,158,145,Governor,1
+2018_general,contest_over_ballots,171,3963,1710007,13,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1684,1671,U.S. Senator,1
+2018_general,contest_over_ballots,207,5441,2070002,13,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,306,293,Agriculture Commissioner,1
+2018_general,contest_over_ballots,207,5441,2070002,13,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,306,293,Land Commissioner,1
+2018_general,contest_over_ballots,087,1887,0870201,12,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,157,145,U.S. Senator,1
+2018_general,contest_over_ballots,207,5441,2070002,12,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,305,293,U.S. Representative District 19,1
+2018_general,contest_over_ballots,455,9084,4550002,12,True,2024-general,33bac87a-d19b-4ece-abb5-9b0c6ef59832,375,363,State Representative District 57,1
+2018_general,contest_over_ballots,455,9084,4550002,12,True,2024-general,bc8e3c23-debf-422e-b30c-0eb6b5e57b20,375,363,U.S. Representative District 8,1
+2018_general,contest_over_ballots,087,1887,0870201,11,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,156,145,Attorney General,1
+2018_general,contest_over_ballots,455,9102,4550021,11,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,172,161,Governor,1
+2018_general,contest_over_ballots,087,1887,0870201,10,True,2024-general,d39f4b0c-66c1-4a2f-b3d1-ab5809f3222c,155,145,U.S. Representative District 13,1
+2018_general,contest_over_ballots,171,3963,1710007,10,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1681,1671,Governor,1
+2018_general,contest_over_ballots,455,9084,4550002,10,True,2024-general,e1f5bb2c-8af7-415c-bf48-94c1dcde2861,373,363,State Senator District 3,1
+2018_general,contest_over_ballots,455,9084,4550002,9,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,372,363,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,455,9084,4550002,9,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,372,363,Attorney General,1
+2018_general,contest_over_ballots,455,9102,4550021,9,True,2024-general,33bac87a-d19b-4ece-abb5-9b0c6ef59832,170,161,State Representative District 57,1
+2018_general,contest_over_ballots,455,9102,4550021,9,True,2024-general,bc8e3c23-debf-422e-b30c-0eb6b5e57b20,170,161,U.S. Representative District 8,1
+2018_general,contest_over_ballots,079,1623,0790404,8,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,105,97,Lt. Governor,1
+2018_general,contest_over_ballots,115,2921,1150011,8,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,81,73,U.S. Senator,1
+2018_general,contest_over_ballots,141,3499,1410169,8,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,884,876,U.S. Senator,1
+2018_general,contest_over_ballots,171,3963,1710007,8,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,1679,1671,Lt. Governor,1
+2018_general,contest_over_ballots,171,3967,1710012,8,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,1406,1398,Lt. Governor,1
+2018_general,contest_over_ballots,207,5444,2070005,8,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,192,184,U.S. Senator,1
+2018_general,contest_over_ballots,227,5931,2270034,8,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,604,596,Lt. Governor,1
+2018_general,contest_over_ballots,227,5942,2270205,8,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,685,677,Governor,1
+2018_general,contest_over_ballots,227,5942,2270205,8,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,685,677,U.S. Senator,1
+2018_general,contest_over_ballots,455,9084,4550002,8,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,371,363,Lt. Governor,1
+2018_general,contest_over_ballots,455,9102,4550021,8,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,169,161,U.S. Senator,1
+2018_general,contest_over_ballots,487,9439,4870001B,8,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,56,48,Governor,1
+2018_general,contest_over_ballots,487,9439,4870001B,8,True,2024-general,d39f4b0c-66c1-4a2f-b3d1-ab5809f3222c,56,48,U.S. Representative District 13,1
+2018_general,contest_over_ballots,039,1132,0390018,7,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,2613,2606,Governor,1
+2018_general,contest_over_ballots,087,1887,0870201,7,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,152,145,Land Commissioner,1
+2018_general,contest_over_ballots,087,1888,0870202,7,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,29,22,Governor,1
+2018_general,contest_over_ballots,087,1888,0870202,7,True,2024-general,d39f4b0c-66c1-4a2f-b3d1-ab5809f3222c,29,22,U.S. Representative District 13,1
+2018_general,contest_over_ballots,105,2012,1050004,7,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,304,297,U.S. Senator,1
+2018_general,contest_over_ballots,171,3967,1710012,7,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1405,1398,U.S. Senator,1
+2018_general,contest_over_ballots,207,5441,2070002,7,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,300,293,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,207,5444,2070005,7,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,191,184,Attorney General,1
+2018_general,contest_over_ballots,207,5444,2070005,7,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,191,184,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,207,5445,2070006,7,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,171,164,Lt. Governor,1
+2018_general,contest_over_ballots,207,5445,2070006,7,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,171,164,Attorney General,1
+2018_general,contest_over_ballots,221,5874,2210404,7,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1257,1250,U.S. Senator,1
+2018_general,contest_over_ballots,227,5931,2270034,7,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,603,596,Governor,1
+2018_general,contest_over_ballots,227,5942,2270205,7,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,684,677,Lt. Governor,1
+2018_general,contest_over_ballots,455,9085,4550003,7,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,235,228,U.S. Senator,1
+2018_general,contest_over_ballots,455,9102,4550021,7,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,168,161,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,487,9439,4870001B,7,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,55,48,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,487,9439,4870001B,7,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,55,48,U.S. Senator,1
+2018_general,contest_over_ballots,085,1870,0850237,6,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,853,847,U.S. Senator,1
+2018_general,contest_over_ballots,087,1888,0870202,6,True,2024-general,89fac902-f23a-4a02-a20e-8149e8dc2d00,28,22,State Senator District 31,1
+2018_general,contest_over_ballots,115,2924,1150017,6,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,49,43,Land Commissioner,1
+2018_general,contest_over_ballots,171,3959,1710003,6,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,821,815,U.S. Senator,1
+2018_general,contest_over_ballots,207,5444,2070005,6,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,190,184,Lt. Governor,1
+2018_general,contest_over_ballots,207,5445,2070006,6,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,170,164,Agriculture Commissioner,1
+2018_general,contest_over_ballots,227,5931,2270034,6,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,602,596,Attorney General,1
+2018_general,contest_over_ballots,227,5950,2270405,6,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,104,98,U.S. Senator,1
+2018_general,contest_over_ballots,439,8105,4391714,6,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1697,1691,U.S. Senator,1
+2018_general,contest_over_ballots,439,8465,4393706,6,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1337,1331,U.S. Senator,1
+2018_general,contest_over_ballots,455,9083,4550001,6,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,305,299,Governor,1
+2018_general,contest_over_ballots,455,9084,4550002,6,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,369,363,Land Commissioner,1
+2018_general,contest_over_ballots,455,9100,4550019,6,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,665,659,Lt. Governor,1
+2018_general,contest_over_ballots,455,9100,4550019,6,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,665,659,Governor,1
+2018_general,contest_over_ballots,455,9102,4550021,6,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,167,161,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,455,9102,4550021,6,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,167,161,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,455,9102,4550021,6,True,2024-general,e1f5bb2c-8af7-415c-bf48-94c1dcde2861,167,161,State Senator District 3,1
+2018_general,contest_over_ballots,455,9102,4550021,6,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,167,161,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,487,9439,4870001B,6,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,54,48,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,487,9439,4870001B,6,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,54,48,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,039,1132,0390018,5,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2611,2606,U.S. Senator,1
+2018_general,contest_over_ballots,079,1623,0790404,5,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,102,97,Agriculture Commissioner,1
+2018_general,contest_over_ballots,079,1623,0790404,5,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,102,97,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,079,1623,0790404,5,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,102,97,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,085,1867,0850234,5,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,429,424,U.S. Senator,1
+2018_general,contest_over_ballots,087,1888,0870202,5,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,27,22,Agriculture Commissioner,1
+2018_general,contest_over_ballots,087,1888,0870202,5,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,27,22,Land Commissioner,1
+2018_general,contest_over_ballots,087,1888,0870202,5,True,2024-general,68bb1ea1-4cf1-4b4d-b1a0-8e5436116324,27,22,Court Of Criminal Appeals Place 8,1
+2018_general,contest_over_ballots,087,1888,0870202,5,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,27,22,Attorney General,1
+2018_general,contest_over_ballots,087,1888,0870202,5,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,27,22,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,087,1888,0870202,5,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,27,22,U.S. Senator,1
+2018_general,contest_over_ballots,111,2023,1110002,5,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,21,16,Governor,1
+2018_general,contest_over_ballots,115,2921,1150011,5,True,2024-general,13bd7a28-1451-451f-87c0-834d051a9d49,78,73,State Representative District 82,1
+2018_general,contest_over_ballots,115,2921,1150011,5,True,2024-general,3dd2ab9b-6037-410d-858b-04c8f4ba4476,78,73,U.S. Representative District 11,1
+2018_general,contest_over_ballots,115,2921,1150011,5,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,78,73,Governor,1
+2018_general,contest_over_ballots,115,2924,1150017,5,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,48,43,Agriculture Commissioner,1
+2018_general,contest_over_ballots,115,2924,1150017,5,True,2024-general,13bd7a28-1451-451f-87c0-834d051a9d49,48,43,State Representative District 82,1
+2018_general,contest_over_ballots,115,2924,1150017,5,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,48,43,Governor,1
+2018_general,contest_over_ballots,115,2924,1150017,5,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,48,43,Attorney General,1
+2018_general,contest_over_ballots,115,2924,1150017,5,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,48,43,U.S. Senator,1
+2018_general,contest_over_ballots,171,3965,1710009,5,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,149,144,Governor,1
+2018_general,contest_over_ballots,207,5441,2070002,5,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,298,293,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,207,5444,2070005,5,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,189,184,Agriculture Commissioner,1
+2018_general,contest_over_ballots,207,5444,2070005,5,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,189,184,Governor,1
+2018_general,contest_over_ballots,207,5444,2070005,5,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,189,184,Comptroller,1
+2018_general,contest_over_ballots,207,5445,2070006,5,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,169,164,U.S. Senator,1
+2018_general,contest_over_ballots,227,5920,2270011,5,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,451,446,U.S. Senator,1
+2018_general,contest_over_ballots,227,5929,2270032,5,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,54,49,Governor,1
+2018_general,contest_over_ballots,227,5929,2270032,5,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,54,49,U.S. Representative District 19,1
+2018_general,contest_over_ballots,227,5950,2270405,5,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,103,98,Lt. Governor,1
+2018_general,contest_over_ballots,227,5950,2270405,5,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,103,98,Governor,1
+2018_general,contest_over_ballots,227,5950,2270405,5,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,103,98,U.S. Representative District 19,1
+2018_general,contest_over_ballots,227,5950,2270405,5,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,103,98,Attorney General,1
+2018_general,contest_over_ballots,263,6306,2630202,5,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,51,46,Governor,1
+2018_general,contest_over_ballots,263,6306,2630202,5,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,51,46,U.S. Representative District 19,1
+2018_general,contest_over_ballots,439,8502,4394069,5,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1087,1082,Governor,1
+2018_general,contest_over_ballots,455,9083,4550001,5,True,2024-general,33bac87a-d19b-4ece-abb5-9b0c6ef59832,304,299,State Representative District 57,1
+2018_general,contest_over_ballots,455,9083,4550001,5,True,2024-general,bc8e3c23-debf-422e-b30c-0eb6b5e57b20,304,299,U.S. Representative District 8,1
+2018_general,contest_over_ballots,455,9084,4550002,5,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,368,363,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,455,9084,4550002,5,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,368,363,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,455,9084,4550002,5,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,368,363,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,455,9084,4550002,5,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,368,363,Comptroller,1
+2018_general,contest_over_ballots,455,9102,4550021,5,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,166,161,Land Commissioner,1
+2018_general,contest_over_ballots,455,9102,4550021,5,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,166,161,Lt. Governor,1
+2018_general,contest_over_ballots,455,9102,4550021,5,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,166,161,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,455,9102,4550021,5,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,166,161,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,455,9102,4550021,5,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,166,161,Comptroller,1
+2018_general,contest_over_ballots,487,9439,4870001B,5,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,53,48,Agriculture Commissioner,1
+2018_general,contest_over_ballots,487,9439,4870001B,5,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,53,48,Land Commissioner,1
+2018_general,contest_over_ballots,487,9439,4870001B,5,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,53,48,Lt. Governor,1
+2018_general,contest_over_ballots,487,9439,4870001B,5,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,53,48,Attorney General,1
+2018_general,contest_over_ballots,487,9439,4870001B,5,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,53,48,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,487,9439,4870001B,5,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,53,48,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,487,9439,4870001B,5,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,53,48,Comptroller,1
+2018_general,contest_over_ballots,037,1089,037002B,4,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,180,176,Governor,1
+2018_general,contest_over_ballots,079,1623,0790404,4,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,101,97,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,079,1623,0790404,4,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,101,97,Land Commissioner,1
+2018_general,contest_over_ballots,079,1623,0790404,4,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,101,97,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,079,1623,0790404,4,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,101,97,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,079,1623,0790404,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,101,97,U.S. Senator,1
+2018_general,contest_over_ballots,085,1639,0850006,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,860,856,U.S. Senator,1
+2018_general,contest_over_ballots,085,1844,0850211,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1889,1885,U.S. Senator,1
+2018_general,contest_over_ballots,087,1887,0870201,4,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,149,145,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,087,1888,0870202,4,True,2024-general,2ad7e833-2610-4333-89d2-ef9fe977dfa6,26,22,State Representative District 68,1
+2018_general,contest_over_ballots,087,1888,0870202,4,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,26,22,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,087,1888,0870202,4,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,26,22,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,087,1888,0870202,4,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,26,22,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,087,1888,0870202,4,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,26,22,Comptroller,1
+2018_general,contest_over_ballots,111,2023,1110002,4,True,2024-general,3bd46b1f-a251-4535-9177-ed46c1c0c6e4,20,16,State Representative District 86,1
+2018_general,contest_over_ballots,111,2023,1110002,4,True,2024-general,89fac902-f23a-4a02-a20e-8149e8dc2d00,20,16,State Senator District 31,1
+2018_general,contest_over_ballots,111,2023,1110002,4,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,20,16,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,111,2023,1110002,4,True,2024-general,d39f4b0c-66c1-4a2f-b3d1-ab5809f3222c,20,16,U.S. Representative District 13,1
+2018_general,contest_over_ballots,111,2023,1110002,4,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,20,16,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,111,2023,1110002,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,20,16,U.S. Senator,1
+2018_general,contest_over_ballots,115,2921,1150011,4,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,77,73,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,115,2921,1150011,4,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,77,73,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,115,2923,1150013,4,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,61,57,Attorney General,1
+2018_general,contest_over_ballots,115,2924,1150017,4,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,47,43,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,115,2924,1150017,4,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,47,43,Lt. Governor,1
+2018_general,contest_over_ballots,115,2924,1150017,4,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,47,43,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,115,2924,1150017,4,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,47,43,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,115,2924,1150017,4,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,47,43,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,115,2924,1150017,4,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,47,43,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,115,2924,1150017,4,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,47,43,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,115,2924,1150017,4,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,47,43,Comptroller,1
+2018_general,contest_over_ballots,141,3458,1410128,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,592,588,U.S. Senator,1
+2018_general,contest_over_ballots,141,3488,1410158,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1175,1171,U.S. Senator,1
+2018_general,contest_over_ballots,171,3959,1710003,4,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,819,815,Governor,1
+2018_general,contest_over_ballots,171,3965,1710009,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,148,144,U.S. Senator,1
+2018_general,contest_over_ballots,207,5441,2070002,4,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,297,293,Comptroller,1
+2018_general,contest_over_ballots,207,5444,2070005,4,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,188,184,U.S. Representative District 19,1
+2018_general,contest_over_ballots,207,5444,2070005,4,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,188,184,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,227,5929,2270032,4,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,53,49,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,227,5929,2270032,4,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,53,49,Land Commissioner,1
+2018_general,contest_over_ballots,227,5929,2270032,4,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,53,49,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,227,5929,2270032,4,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,53,49,Attorney General,1
+2018_general,contest_over_ballots,227,5929,2270032,4,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,53,49,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,227,5929,2270032,4,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,53,49,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,227,5929,2270032,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,53,49,U.S. Senator,1
+2018_general,contest_over_ballots,227,5939,2270104,4,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,26,22,Governor,1
+2018_general,contest_over_ballots,227,5942,2270205,4,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,681,677,Attorney General,1
+2018_general,contest_over_ballots,227,5946,2270304,4,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,245,241,Governor,1
+2018_general,contest_over_ballots,227,5949,2270404,4,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,264,260,Land Commissioner,1
+2018_general,contest_over_ballots,227,5950,2270405,4,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,102,98,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,227,5950,2270405,4,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,102,98,Land Commissioner,1
+2018_general,contest_over_ballots,227,5950,2270405,4,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,102,98,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,227,5950,2270405,4,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,102,98,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,227,5950,2270405,4,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,102,98,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,227,5950,2270405,4,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,102,98,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,383,7528,3830003B,4,True,2024-general,070a713e-8817-455e-9587-fea97798e1be,22,18,State Representative District 72,1
+2018_general,contest_over_ballots,383,7528,3830003B,4,True,2024-general,68bb1ea1-4cf1-4b4d-b1a0-8e5436116324,22,18,Court Of Criminal Appeals Place 8,1
+2018_general,contest_over_ballots,383,7528,3830003B,4,True,2024-general,a10bddd9-f9c9-42f8-a8ea-1daf415cfb24,22,18,U.S. Representative District 23,1
+2018_general,contest_over_ballots,383,7528,3830003B,4,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,22,18,Governor,1
+2018_general,contest_over_ballots,383,7528,3830003B,4,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,22,18,Attorney General,1
+2018_general,contest_over_ballots,383,7528,3830003B,4,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,22,18,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,383,7528,3830003B,4,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,22,18,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,383,7528,3830003B,4,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,22,18,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,383,7528,3830003B,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,22,18,U.S. Senator,1
+2018_general,contest_over_ballots,439,7909,4391023,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,896,892,U.S. Senator,1
+2018_general,contest_over_ballots,439,7994,4391294,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1423,1419,U.S. Senator,1
+2018_general,contest_over_ballots,439,8292,4392721,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1129,1125,U.S. Senator,1
+2018_general,contest_over_ballots,439,8320,4393041,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2041,2037,U.S. Senator,1
+2018_general,contest_over_ballots,439,8465,4393706,4,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1335,1331,Governor,1
+2018_general,contest_over_ballots,439,8469,4393725,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1402,1398,U.S. Senator,1
+2018_general,contest_over_ballots,439,8594,4394452,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1323,1319,U.S. Senator,1
+2018_general,contest_over_ballots,455,9084,4550002,4,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,367,363,Agriculture Commissioner,1
+2018_general,contest_over_ballots,455,9084,4550002,4,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,367,363,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,455,9084,4550002,4,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,367,363,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,455,9085,4550003,4,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,232,228,Governor,1
+2018_general,contest_over_ballots,455,9085,4550003,4,True,2024-general,e1f5bb2c-8af7-415c-bf48-94c1dcde2861,232,228,State Senator District 3,1
+2018_general,contest_over_ballots,455,9100,4550019,4,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,663,659,U.S. Senator,1
+2018_general,contest_over_ballots,455,9102,4550021,4,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,165,161,Agriculture Commissioner,1
+2018_general,contest_over_ballots,455,9102,4550021,4,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,165,161,Attorney General,1
+2018_general,contest_over_ballots,487,9439,4870001B,4,True,2024-general,68bb1ea1-4cf1-4b4d-b1a0-8e5436116324,52,48,Court Of Criminal Appeals Place 8,1
+2018_general,contest_over_ballots,487,9439,4870001B,4,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,52,48,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,489,9444,4890002,4,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,23,19,Governor,1
+2018_general,contest_over_ballots,041,1215,0410021,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,845,842,U.S. Senator,1
+2018_general,contest_over_ballots,079,1623,0790404,3,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,100,97,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,079,1623,0790404,3,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,100,97,U.S. Representative District 19,1
+2018_general,contest_over_ballots,079,1623,0790404,3,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,100,97,Attorney General,1
+2018_general,contest_over_ballots,085,1642,0850009,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1435,1432,U.S. Senator,1
+2018_general,contest_over_ballots,085,1864,0850231,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1181,1178,U.S. Senator,1
+2018_general,contest_over_ballots,087,1887,0870201,3,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,148,145,Agriculture Commissioner,1
+2018_general,contest_over_ballots,087,1887,0870201,3,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,148,145,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,087,1887,0870201,3,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,148,145,Comptroller,1
+2018_general,contest_over_ballots,111,2023,1110002,3,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,19,16,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,111,2026,1110005,3,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,7,4,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,111,2026,1110005,3,True,2024-general,68bb1ea1-4cf1-4b4d-b1a0-8e5436116324,7,4,Court Of Criminal Appeals Place 8,1
+2018_general,contest_over_ballots,111,2026,1110005,3,True,2024-general,89fac902-f23a-4a02-a20e-8149e8dc2d00,7,4,State Senator District 31,1
+2018_general,contest_over_ballots,111,2026,1110005,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,7,4,Governor,1
+2018_general,contest_over_ballots,115,2921,1150011,3,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,76,73,Agriculture Commissioner,1
+2018_general,contest_over_ballots,115,2921,1150011,3,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,76,73,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,115,2921,1150011,3,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,76,73,Lt. Governor,1
+2018_general,contest_over_ballots,115,2921,1150011,3,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,76,73,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,115,2921,1150011,3,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,76,73,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,115,2921,1150011,3,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,76,73,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,115,2921,1150011,3,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,76,73,Comptroller,1
+2018_general,contest_over_ballots,115,2923,1150013,3,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,60,57,Lt. Governor,1
+2018_general,contest_over_ballots,141,3445,1410115,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,996,993,U.S. Senator,1
+2018_general,contest_over_ballots,141,3501,1410171,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,664,661,U.S. Senator,1
+2018_general,contest_over_ballots,141,3523,1410193,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,375,372,U.S. Senator,1
+2018_general,contest_over_ballots,171,3959,1710003,3,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,818,815,Lt. Governor,1
+2018_general,contest_over_ballots,171,3961,1710005,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1335,1332,Governor,1
+2018_general,contest_over_ballots,171,3965,1710009,3,True,2024-general,7e0e80a7-fd8a-4259-9a78-1af5a138fc0e,147,144,U.S. Representative District 21,1
+2018_general,contest_over_ballots,171,3965,1710009,3,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,147,144,Comptroller,1
+2018_general,contest_over_ballots,171,3967,1710012,3,True,2024-general,7e0e80a7-fd8a-4259-9a78-1af5a138fc0e,1401,1398,U.S. Representative District 21,1
+2018_general,contest_over_ballots,193,4202,1930023,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,525,522,Governor,1
+2018_general,contest_over_ballots,201,4517,2010283,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,866,863,Governor,1
+2018_general,contest_over_ballots,201,4517,2010283,3,True,2024-general,db63dd22-1da4-459f-81be-fed3664ee140,866,863,Harris County Judge,1
+2018_general,contest_over_ballots,207,5441,2070002,3,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,296,293,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,207,5444,2070005,3,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,187,184,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,207,5445,2070006,3,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,167,164,Land Commissioner,1
+2018_general,contest_over_ballots,207,5445,2070006,3,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,167,164,U.S. Representative District 19,1
+2018_general,contest_over_ballots,221,5863,2210105,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1529,1526,U.S. Senator,1
+2018_general,contest_over_ballots,221,5865,2210112,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,961,958,U.S. Senator,1
+2018_general,contest_over_ballots,227,5929,2270032,3,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,52,49,Agriculture Commissioner,1
+2018_general,contest_over_ballots,227,5929,2270032,3,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,52,49,Lt. Governor,1
+2018_general,contest_over_ballots,227,5929,2270032,3,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,52,49,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,227,5929,2270032,3,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,52,49,Comptroller,1
+2018_general,contest_over_ballots,227,5931,2270034,3,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,599,596,Agriculture Commissioner,1
+2018_general,contest_over_ballots,227,5931,2270034,3,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,599,596,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,25,22,Agriculture Commissioner,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,25,22,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,25,22,Lt. Governor,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,25,22,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,25,22,U.S. Representative District 19,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,25,22,Attorney General,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,25,22,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,25,22,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,25,22,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,25,22,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,25,22,Comptroller,1
+2018_general,contest_over_ballots,227,5939,2270104,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,25,22,U.S. Senator,1
+2018_general,contest_over_ballots,227,5942,2270205,3,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,680,677,U.S. Representative District 19,1
+2018_general,contest_over_ballots,227,5942,2270205,3,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,680,677,Comptroller,1
+2018_general,contest_over_ballots,227,5943,2270207,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,518,515,Governor,1
+2018_general,contest_over_ballots,227,5949,2270404,3,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,263,260,Lt. Governor,1
+2018_general,contest_over_ballots,227,5949,2270404,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,263,260,Governor,1
+2018_general,contest_over_ballots,227,5949,2270404,3,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,263,260,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,227,5950,2270405,3,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,101,98,Agriculture Commissioner,1
+2018_general,contest_over_ballots,227,5950,2270405,3,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,101,98,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,227,5950,2270405,3,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,101,98,Comptroller,1
+2018_general,contest_over_ballots,227,5951,2270408,3,True,2024-general,070a713e-8817-455e-9587-fea97798e1be,24,21,State Representative District 72,1
+2018_general,contest_over_ballots,227,5951,2270408,3,True,2024-general,89fac902-f23a-4a02-a20e-8149e8dc2d00,24,21,State Senator District 31,1
+2018_general,contest_over_ballots,227,5951,2270408,3,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,24,21,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,227,5951,2270408,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,24,21,Governor,1
+2018_general,contest_over_ballots,227,5951,2270408,3,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,24,21,U.S. Representative District 19,1
+2018_general,contest_over_ballots,227,5951,2270408,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,24,21,U.S. Senator,1
+2018_general,contest_over_ballots,227,5954,227208C,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,85,82,Governor,1
+2018_general,contest_over_ballots,229,5955,2290001,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,272,269,U.S. Senator,1
+2018_general,contest_over_ballots,263,6306,2630202,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,49,46,U.S. Senator,1
+2018_general,contest_over_ballots,339,6949,3390030,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,2095,2092,Governor,1
+2018_general,contest_over_ballots,383,7528,3830003B,3,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,21,18,Agriculture Commissioner,1
+2018_general,contest_over_ballots,383,7528,3830003B,3,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,21,18,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,383,7528,3830003B,3,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,21,18,Comptroller,1
+2018_general,contest_over_ballots,439,7994,4391294,3,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1422,1419,Governor,1
+2018_general,contest_over_ballots,439,8110,4391722,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,260,257,U.S. Senator,1
+2018_general,contest_over_ballots,439,8124,4391837,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,558,555,U.S. Senator,1
+2018_general,contest_over_ballots,439,8312,4392843,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1022,1019,U.S. Senator,1
+2018_general,contest_over_ballots,439,8390,4393386,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1630,1627,U.S. Senator,1
+2018_general,contest_over_ballots,439,8411,4393486,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1998,1995,U.S. Senator,1
+2018_general,contest_over_ballots,439,8502,4394069,3,True,2024-general,28ea92cc-9967-46c6-a551-593233252b91,1085,1082,U.S. Representative District 12,1
+2018_general,contest_over_ballots,439,8502,4394069,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1085,1082,U.S. Senator,1
+2018_general,contest_over_ballots,439,8661,4394724,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,749,746,U.S. Senator,1
+2018_general,contest_over_ballots,439,8668,4394829,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,780,777,U.S. Senator,1
+2018_general,contest_over_ballots,455,9085,4550003,3,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,231,228,Agriculture Commissioner,1
+2018_general,contest_over_ballots,455,9085,4550003,3,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,231,228,Lt. Governor,1
+2018_general,contest_over_ballots,455,9085,4550003,3,True,2024-general,bc8e3c23-debf-422e-b30c-0eb6b5e57b20,231,228,U.S. Representative District 8,1
+2018_general,contest_over_ballots,489,9444,4890002,3,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,22,19,U.S. Senator,1
+2018_general,contest_over_ballots,033,1051,0330003,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,88,86,Governor,1
+2018_general,contest_over_ballots,033,1051,0330003,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,88,86,U.S. Senator,1
+2018_general,contest_over_ballots,037,1089,037002B,2,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,178,176,Lt. Governor,1
+2018_general,contest_over_ballots,037,1089,037002B,2,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,178,176,Attorney General,1
+2018_general,contest_over_ballots,039,1158,0390044,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2531,2529,U.S. Senator,1
+2018_general,contest_over_ballots,079,1623,0790404,2,True,2024-general,758e3e6a-271e-4efe-a16a-62d376eabbd2,99,97,State Representative District 88,1
+2018_general,contest_over_ballots,079,1623,0790404,2,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,99,97,Comptroller,1
+2018_general,contest_over_ballots,085,1857,0850224,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1155,1153,U.S. Senator,1
+2018_general,contest_over_ballots,087,1888,0870202,2,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,24,22,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,087,1892,0870402,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,63,61,U.S. Senator,1
+2018_general,contest_over_ballots,105,2012,1050004,2,True,2024-general,a10bddd9-f9c9-42f8-a8ea-1daf415cfb24,299,297,U.S. Representative District 23,1
+2018_general,contest_over_ballots,105,2012,1050004,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,299,297,Governor,1
+2018_general,contest_over_ballots,111,2023,1110002,2,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,18,16,Agriculture Commissioner,1
+2018_general,contest_over_ballots,111,2023,1110002,2,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,18,16,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,111,2023,1110002,2,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,18,16,Land Commissioner,1
+2018_general,contest_over_ballots,111,2023,1110002,2,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,18,16,Lt. Governor,1
+2018_general,contest_over_ballots,111,2023,1110002,2,True,2024-general,68bb1ea1-4cf1-4b4d-b1a0-8e5436116324,18,16,Court Of Criminal Appeals Place 8,1
+2018_general,contest_over_ballots,111,2023,1110002,2,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,18,16,Attorney General,1
+2018_general,contest_over_ballots,111,2023,1110002,2,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,18,16,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,111,2023,1110002,2,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,18,16,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,111,2023,1110002,2,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,18,16,Comptroller,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,7,5,Agriculture Commissioner,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,3bd46b1f-a251-4535-9177-ed46c1c0c6e4,7,5,State Representative District 86,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,7,5,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,7,5,Land Commissioner,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,7,5,Lt. Governor,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,68bb1ea1-4cf1-4b4d-b1a0-8e5436116324,7,5,Court Of Criminal Appeals Place 8,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,89fac902-f23a-4a02-a20e-8149e8dc2d00,7,5,State Senator District 31,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,7,5,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,7,5,Governor,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,7,5,Attorney General,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,d39f4b0c-66c1-4a2f-b3d1-ab5809f3222c,7,5,U.S. Representative District 13,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,7,5,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,7,5,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,7,5,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,7,5,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,7,5,Comptroller,1
+2018_general,contest_over_ballots,111,2024,1110003,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,7,5,U.S. Senator,1
+2018_general,contest_over_ballots,111,2026,1110005,2,True,2024-general,3bd46b1f-a251-4535-9177-ed46c1c0c6e4,6,4,State Representative District 86,1
+2018_general,contest_over_ballots,111,2026,1110005,2,True,2024-general,d39f4b0c-66c1-4a2f-b3d1-ab5809f3222c,6,4,U.S. Representative District 13,1
+2018_general,contest_over_ballots,111,2026,1110005,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,6,4,U.S. Senator,1
+2018_general,contest_over_ballots,115,2921,1150011,2,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,75,73,Attorney General,1
+2018_general,contest_over_ballots,115,2923,1150013,2,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,59,57,Agriculture Commissioner,1
+2018_general,contest_over_ballots,115,2923,1150013,2,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,59,57,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,115,2923,1150013,2,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,59,57,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,115,2923,1150013,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,59,57,U.S. Senator,1
+2018_general,contest_over_ballots,115,2924,1150017,2,True,2024-general,3dd2ab9b-6037-410d-858b-04c8f4ba4476,45,43,U.S. Representative District 11,1
+2018_general,contest_over_ballots,141,3500,1410170,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1222,1220,U.S. Senator,1
+2018_general,contest_over_ballots,163,3846,1630009,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,502,500,U.S. Senator,1
+2018_general,contest_over_ballots,171,3962,1710006,2,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,517,515,Lt. Governor,1
+2018_general,contest_over_ballots,171,3964,1710008,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,255,253,Governor,1
+2018_general,contest_over_ballots,171,3965,1710009,2,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,146,144,Lt. Governor,1
+2018_general,contest_over_ballots,171,3965,1710009,2,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,146,144,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,171,3965,1710009,2,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,146,144,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,171,3965,1710009,2,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,146,144,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,201,4517,2010283,2,True,2024-general,7556c4c5-c638-48f4-bcd4-55e101abdc29,865,863,U.S. Representative District 18,1
+2018_general,contest_over_ballots,201,4517,2010283,2,True,2024-general,ac44e4a4-f79a-45a7-8ed8-f1cb8b1809fa,865,863,State Senator District 15,1
+2018_general,contest_over_ballots,201,4517,2010283,2,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,865,863,Comptroller,1
+2018_general,contest_over_ballots,201,4797,2010563,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,2245,2243,Governor,1
+2018_general,contest_over_ballots,201,4809,2010575,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1950,1948,Governor,1
+2018_general,contest_over_ballots,207,5441,2070002,2,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,295,293,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,207,5445,2070006,2,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,166,164,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,207,5445,2070006,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,166,164,Governor,1
+2018_general,contest_over_ballots,207,5449,2070010,2,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,94,92,U.S. Representative District 19,1
+2018_general,contest_over_ballots,207,5449,2070010,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,94,92,U.S. Senator,1
+2018_general,contest_over_ballots,219,5859,2190045,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,798,796,U.S. Senator,1
+2018_general,contest_over_ballots,221,5862,2210103,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1696,1694,U.S. Senator,1
+2018_general,contest_over_ballots,227,5927,2270026,2,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,205,203,U.S. Representative District 19,1
+2018_general,contest_over_ballots,227,5927,2270026,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,205,203,U.S. Senator,1
+2018_general,contest_over_ballots,227,5928,2270031,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,36,34,U.S. Senator,1
+2018_general,contest_over_ballots,227,5929,2270032,2,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,51,49,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,227,5931,2270034,2,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,598,596,U.S. Representative District 19,1
+2018_general,contest_over_ballots,227,5931,2270034,2,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,598,596,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,227,5936,2270045,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,342,340,U.S. Senator,1
+2018_general,contest_over_ballots,227,5939,2270104,2,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,24,22,Land Commissioner,1
+2018_general,contest_over_ballots,227,5942,2270205,2,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,679,677,Agriculture Commissioner,1
+2018_general,contest_over_ballots,227,5942,2270205,2,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,679,677,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,227,5943,2270207,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,517,515,U.S. Senator,1
+2018_general,contest_over_ballots,227,5951,2270408,2,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,23,21,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,229,5957,2290004,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,144,142,U.S. Senator,1
+2018_general,contest_over_ballots,263,6306,2630202,2,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,48,46,Lt. Governor,1
+2018_general,contest_over_ballots,263,6308,2630302,2,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,23,21,Lt. Governor,1
+2018_general,contest_over_ballots,303,6580,3030044,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,649,647,Governor,1
+2018_general,contest_over_ballots,303,6580,3030044,2,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,649,647,U.S. Representative District 19,1
+2018_general,contest_over_ballots,323,6800,323002B,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,789,787,U.S. Senator,1
+2018_general,contest_over_ballots,339,6969,3390046,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1309,1307,U.S. Senator,1
+2018_general,contest_over_ballots,351,7128,3510013,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,441,439,U.S. Senator,1
+2018_general,contest_over_ballots,383,7528,3830003B,2,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,20,18,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,387,7535,3870001,2,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,28,26,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,387,7535,3870001,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,28,26,U.S. Senator,1
+2018_general,contest_over_ballots,387,7546,3870027,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,232,230,Governor,1
+2018_general,contest_over_ballots,387,7546,3870027,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,232,230,U.S. Senator,1
+2018_general,contest_over_ballots,411,7722,411002B,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,171,169,U.S. Senator,1
+2018_general,contest_over_ballots,431,7872,4310002A,2,True,2024-general,3dd2ab9b-6037-410d-858b-04c8f4ba4476,75,73,U.S. Representative District 11,1
+2018_general,contest_over_ballots,431,7872,4310002A,2,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,75,73,Governor,1
+2018_general,contest_over_ballots,439,7946,4391119,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2078,2076,U.S. Senator,1
+2018_general,contest_over_ballots,439,8110,4391722,2,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,259,257,Land Commissioner,1
+2018_general,contest_over_ballots,439,8111,4391723,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,317,315,U.S. Senator,1
+2018_general,contest_over_ballots,439,8162,4392221,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1005,1003,U.S. Senator,1
+2018_general,contest_over_ballots,439,8293,4392726,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1245,1243,U.S. Senator,1
+2018_general,contest_over_ballots,439,8318,4393039,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1531,1529,U.S. Senator,1
+2018_general,contest_over_ballots,439,8552,4394232,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,591,589,U.S. Senator,1
+2018_general,contest_over_ballots,439,8663,4394733,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,867,865,U.S. Senator,1
+2018_general,contest_over_ballots,455,9083,4550001,2,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,301,299,U.S. Senator,1
+2018_general,contest_over_ballots,455,9085,4550003,2,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,230,228,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,455,9085,4550003,2,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,230,228,Attorney General,1
+2018_general,contest_over_ballots,455,9085,4550003,2,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,230,228,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,455,9086,4550004,2,True,2024-general,bc8e3c23-debf-422e-b30c-0eb6b5e57b20,145,143,U.S. Representative District 8,1
+2018_general,contest_over_ballots,455,9100,4550019,2,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,661,659,Land Commissioner,1
+2018_general,contest_over_ballots,455,9101,4550020,2,True,2024-general,33bac87a-d19b-4ece-abb5-9b0c6ef59832,41,39,State Representative District 57,1
+2018_general,contest_over_ballots,487,9439,4870001B,2,True,2024-general,2ad7e833-2610-4333-89d2-ef9fe977dfa6,50,48,State Representative District 68,1
+2018_general,contest_over_ballots,005,37,0050010B,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,52,51,Land Commissioner,1
+2018_general,contest_over_ballots,005,37,0050010B,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,52,51,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,005,37,0050010B,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,52,51,Governor,1
+2018_general,contest_over_ballots,005,37,0050010B,1,True,2024-general,be964ea5-35d7-48b3-a29d-b8bb7ecf8910,52,51,U.S. Representative District 1,1
+2018_general,contest_over_ballots,005,37,0050010B,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,52,51,Attorney General,1
+2018_general,contest_over_ballots,005,37,0050010B,1,True,2024-general,e1f5bb2c-8af7-415c-bf48-94c1dcde2861,52,51,State Senator District 3,1
+2018_general,contest_over_ballots,005,37,0050010B,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,52,51,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,005,37,0050010B,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,52,51,U.S. Senator,1
+2018_general,contest_over_ballots,005,50,0050023,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,299,298,U.S. Senator,1
+2018_general,contest_over_ballots,011,89,0110201,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,143,142,Governor,1
+2018_general,contest_over_ballots,011,89,0110201,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,143,142,U.S. Senator,1
+2018_general,contest_over_ballots,011,91,0110301,1,True,2024-general,d39f4b0c-66c1-4a2f-b3d1-ab5809f3222c,203,202,U.S. Representative District 13,1
+2018_general,contest_over_ballots,029,405,0291151,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,714,713,U.S. Senator,1
+2018_general,contest_over_ballots,029,899,0294085,1,True,2024-general,567af786-3a8c-49b0-a54c-933ad119b483,13,12,150Th District Judge,1
+2018_general,contest_over_ballots,029,899,0294085,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,13,12,Lt. Governor,1
+2018_general,contest_over_ballots,029,899,0294085,1,True,2024-general,62382e79-98be-47e5-9f6f-af982221bcc1,13,12,Court Of Appeals Dist. 4 Pl.2,1
+2018_general,contest_over_ballots,029,899,0294085,1,True,2024-general,b0c0a306-d7fb-4fe5-a08a-643d0b17dac4,13,12,Court Of Appeals Dist. 4 Pl.7,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,09c6e613-36f0-4df5-bc37-9489f8179b61,1,0,289Th District Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,0b339b88-c0ba-4eba-b059-906ec08ecfdb,1,0,Bexar County Court At Law No. 14,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,1,0,Agriculture Commissioner,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,3e85abd9-a58d-41e6-9b90-d3e99f43bd6d,1,0,Bexar County J.P. Pct. 4 Pl. 1,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,1,0,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,4861edbe-bcca-41b6-9e2b-79504fc12657,1,0,Bexar County Court At Law No.5,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,498d1a3c-8d5b-4f5b-8f31-7cd5459a2a2c,1,0,290Th District Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,1,0,Land Commissioner,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,567af786-3a8c-49b0-a54c-933ad119b483,1,0,150Th District Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,5a5635e7-565d-4934-978e-b7f95c2b011c,1,0,Bexar Co. Criminal District Attorney,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,5de0ee4c-18cd-498a-86bd-ba4b34f50cbd,1,0,288Th District Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,1,0,Lt. Governor,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,62382e79-98be-47e5-9f6f-af982221bcc1,1,0,Court Of Appeals Dist. 4 Pl.2,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,68ef1021-9bc1-407d-995f-cc85b835f461,1,0,State Representative District 120,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,6f0cf5fa-417d-425c-8342-992071f7be59,1,0,Bexar County Clerk,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,72891c64-aabb-489a-80a1-a81f0282759b,1,0,State Board Of Education District 3,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,75295d49-8969-4ee2-b02b-f700413b08a6,1,0,187Th District Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,7b30708a-8470-45fd-b7a4-97db7458cbfd,1,0,Court Of Appeals Dist. 4 Pl.4,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,83fdb7a0-16ea-4cb2-9dd9-b413b52ac51d,1,0,Bexar County Court At Law No.8,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,85eeb377-4dec-4079-97b0-261e65384d1e,1,0,226Th District Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,8cb121ad-2b4e-43c2-a5e4-4fc01228a63c,1,0,Bexar County Court At Law No.4,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,1,0,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,90e17b66-1df2-441f-b41c-d7d4a52008d5,1,0,Bexar County Court At Law No.10,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1,0,Governor,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,a705c417-173f-4f8b-9423-97dc2071293b,1,0,Bexar County Court At Law No.2,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,aafb3afd-dc4c-44ab-ae97-d78cbb3fe0a0,1,0,Bexar County Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,b0c0a306-d7fb-4fe5-a08a-643d0b17dac4,1,0,Court Of Appeals Dist. 4 Pl.7,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,b73a7bb1-63da-4b13-99df-712fb5b453d1,1,0,285Th District Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,bdd04e0a-286d-4fdf-a0c8-6c552a3b99b3,1,0,Bexar County Court At Law No.3,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,bdeaec99-3369-4ed1-bf9a-4f7aeec96ae3,1,0,Bexar County District Clerk,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,c01fdc1e-e1ac-41eb-a4bd-334c70a57780,1,0,Bexar County Probate Court No.1,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,1,0,Attorney General,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,caae25e6-9e66-48c8-9674-1660f115101f,1,0,144Th District Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,d40cfd99-985a-4112-b9f3-880121a5374f,1,0,Court Of Appeals Dist. 4 Pl.3,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,1,0,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,d53671b2-3110-49d9-891e-6fc5e793fe81,1,0,45Th District Judge,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,d6ccfab0-af43-4f99-934a-b982f5321d9c,1,0,Bexar County Court At Law No.1,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,1,0,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,d89d1368-b108-40a4-9ec2-6e0341b319ee,1,0,Bexar County Probate Court No.2,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,db700e1c-5de7-44bd-90fa-bcb6bc2f7d66,1,0,Court Of Appeals Dist. 4 Pl.5,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,de6bb0ca-1ddf-4346-b8b6-17071a50fdd9,1,0,Bexar County Court At Law No.9,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,df9a38bd-adf4-4907-94dc-b8e8c2db3682,1,0,Bexar County Court At Law No. 13,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,1,0,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,1,0,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,1,0,Comptroller,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,e944a065-b333-43c1-a3d6-36951d96abfb,1,0,Bexar County Court At Law No. 15,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1,0,U.S. Senator,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,fa9a3e24-5363-4f7f-975d-772505dbe569,1,0,U.S. Representative District 28,1
+2018_general,contest_over_ballots,029,1027,0294213,1,True,2024-general,fe03b6ef-fb62-490c-bc61-4f19c979426a,1,0,Bexar County Court At Law No.7,1
+2018_general,contest_over_ballots,033,1051,0330003,1,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,87,86,U.S. Representative District 19,1
+2018_general,contest_over_ballots,033,1051,0330003,1,True,2024-general,e9e2f002-84d8-49c1-8430-b55bf42cc123,87,86,State Representative District 83,1
+2018_general,contest_over_ballots,033,1053,033001A,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,58,57,Attorney General,1
+2018_general,contest_over_ballots,037,1081,0370021,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,150,149,Governor,1
+2018_general,contest_over_ballots,037,1089,037002B,1,True,2024-general,066f779f-ab83-432f-a576-571e5c7f7452,177,176,U.S. Representative District 4,1
+2018_general,contest_over_ballots,037,1089,037002B,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,177,176,Agriculture Commissioner,1
+2018_general,contest_over_ballots,037,1089,037002B,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,177,176,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,037,1089,037002B,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,177,176,Land Commissioner,1
+2018_general,contest_over_ballots,037,1089,037002B,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,177,176,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,037,1089,037002B,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,177,176,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,037,1089,037002B,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,177,176,U.S. Senator,1
+2018_general,contest_over_ballots,039,1160,0390046,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2691,2690,U.S. Senator,1
+2018_general,contest_over_ballots,039,1164,0390050,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2304,2303,U.S. Senator,1
+2018_general,contest_over_ballots,041,1200,0410006,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,588,587,U.S. Senator,1
+2018_general,contest_over_ballots,041,1217,0410023,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,38,37,Land Commissioner,1
+2018_general,contest_over_ballots,041,1217,0410023,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,38,37,Governor,1
+2018_general,contest_over_ballots,041,1217,0410023,1,True,2024-general,bbcebfc4-3c8a-4b0b-a21a-983c027f4642,38,37,State Senator District 5,1
+2018_general,contest_over_ballots,041,1217,0410023,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,38,37,Attorney General,1
+2018_general,contest_over_ballots,041,1217,0410023,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,38,37,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,041,1217,0410023,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,38,37,Comptroller,1
+2018_general,contest_over_ballots,041,1265,0410071,1,True,2024-general,978ffdf6-ee35-411b-ab10-c42b9beb348e,77,76,U.S. Representative District 17,1
+2018_general,contest_over_ballots,041,1265,0410071,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,77,76,Governor,1
+2018_general,contest_over_ballots,041,1265,0410071,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,77,76,U.S. Senator,1
+2018_general,contest_over_ballots,041,1272,0410078,1,True,2024-general,978ffdf6-ee35-411b-ab10-c42b9beb348e,132,131,U.S. Representative District 17,1
+2018_general,contest_over_ballots,041,1272,0410078,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,132,131,Governor,1
+2018_general,contest_over_ballots,041,1272,0410078,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,132,131,U.S. Senator,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,0b0bc6d2-1ab1-4298-a0d3-f9a285cd00c7,3,2,State Representative District 12,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,3,2,Agriculture Commissioner,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,3,2,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,3,2,Land Commissioner,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,3,2,Lt. Governor,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,3,2,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,978ffdf6-ee35-411b-ab10-c42b9beb348e,3,2,U.S. Representative District 17,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,3,2,Governor,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,bbcebfc4-3c8a-4b0b-a21a-983c027f4642,3,2,State Senator District 5,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,3,2,Attorney General,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,3,2,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,3,2,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,3,2,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,3,2,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,3,2,Comptroller,1
+2018_general,contest_over_ballots,041,1286,0410091B,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,3,2,U.S. Senator,1
+2018_general,contest_over_ballots,041,1296,0410101,1,True,2024-general,0b0bc6d2-1ab1-4298-a0d3-f9a285cd00c7,20,19,State Representative District 12,1
+2018_general,contest_over_ballots,041,1296,0410101,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,20,19,Agriculture Commissioner,1
+2018_general,contest_over_ballots,041,1296,0410101,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,20,19,Lt. Governor,1
+2018_general,contest_over_ballots,041,1296,0410101,1,True,2024-general,978ffdf6-ee35-411b-ab10-c42b9beb348e,20,19,U.S. Representative District 17,1
+2018_general,contest_over_ballots,047,1319,0470003,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,333,332,U.S. Senator,1
+2018_general,contest_over_ballots,079,1623,0790404,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,98,97,Governor,1
+2018_general,contest_over_ballots,085,1671,0850038,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,402,401,U.S. Senator,1
+2018_general,contest_over_ballots,085,1862,0850229,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,555,554,U.S. Senator,1
+2018_general,contest_over_ballots,085,1868,0850235,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1148,1147,U.S. Senator,1
+2018_general,contest_over_ballots,087,1887,0870201,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,146,145,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,087,1887,0870201,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,146,145,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,087,1888,0870202,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,23,22,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,087,1892,0870402,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,62,61,Agriculture Commissioner,1
+2018_general,contest_over_ballots,087,1892,0870402,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,62,61,Lt. Governor,1
+2018_general,contest_over_ballots,087,1892,0870402,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,62,61,Governor,1
+2018_general,contest_over_ballots,087,1892,0870402,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,62,61,Attorney General,1
+2018_general,contest_over_ballots,087,1892,0870402,1,True,2024-general,d39f4b0c-66c1-4a2f-b3d1-ab5809f3222c,62,61,U.S. Representative District 13,1
+2018_general,contest_over_ballots,087,1892,0870402,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,62,61,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,087,1892,0870402,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,62,61,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,087,1892,0870402,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,62,61,Comptroller,1
+2018_general,contest_over_ballots,111,2026,1110005,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,5,4,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,111,2026,1110005,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,5,4,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,111,2026,1110005,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,5,4,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,111,2026,1110005,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,5,4,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,115,2921,1150011,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,74,73,Land Commissioner,1
+2018_general,contest_over_ballots,115,2923,1150013,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,58,57,Land Commissioner,1
+2018_general,contest_over_ballots,115,2923,1150013,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,58,57,Governor,1
+2018_general,contest_over_ballots,115,2923,1150013,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,58,57,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,115,2923,1150013,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,58,57,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,115,2923,1150013,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,58,57,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,115,2923,1150013,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,58,57,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,115,2923,1150013,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,58,57,Comptroller,1
+2018_general,contest_over_ballots,121,2964,1211028,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,305,304,U.S. Senator,1
+2018_general,contest_over_ballots,125,3194,1250004,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,134,133,Governor,1
+2018_general,contest_over_ballots,141,3335,1410005,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1390,1389,U.S. Senator,1
+2018_general,contest_over_ballots,141,3436,1410106,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1432,1431,U.S. Senator,1
+2018_general,contest_over_ballots,141,3531,1410201,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1184,1183,U.S. Senator,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,1,0,Agriculture Commissioner,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,1,0,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,1,0,Land Commissioner,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,1,0,Lt. Governor,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,7233fa09-3942-4c99-adee-5ff230673204,1,0,State Representative District 75,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,8b6a08d4-4c51-4a56-bff6-7e09c2d3e11f,1,0,U.S. Representative District 16,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,1,0,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1,0,Governor,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,1,0,Attorney General,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,1,0,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,1,0,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,1,0,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,1,0,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,1,0,Comptroller,1
+2018_general,contest_over_ballots,141,3534,1410204,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1,0,U.S. Senator,1
+2018_general,contest_over_ballots,157,3634,1571014,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,3022,3021,U.S. Senator,1
+2018_general,contest_over_ballots,171,3961,1710005,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1333,1332,U.S. Senator,1
+2018_general,contest_over_ballots,171,3965,1710009,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,145,144,Agriculture Commissioner,1
+2018_general,contest_over_ballots,171,3965,1710009,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,145,144,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,171,3965,1710009,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,145,144,Land Commissioner,1
+2018_general,contest_over_ballots,171,3965,1710009,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,145,144,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,171,3966,1710010,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,572,571,Governor,1
+2018_general,contest_over_ballots,181,4040,1810408,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,539,538,U.S. Senator,1
+2018_general,contest_over_ballots,187,4113,1870212,1,True,2024-general,90b76e1f-cf53-40e2-a39c-02eceeff3fdb,94,93,State Representative District 44,1
+2018_general,contest_over_ballots,193,4201,1930022,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,692,691,Governor,1
+2018_general,contest_over_ballots,201,4284,2010050,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,2233,2232,Governor,1
+2018_general,contest_over_ballots,201,4358,2010124,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1539,1538,Governor,1
+2018_general,contest_over_ballots,201,4517,2010283,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,864,863,Land Commissioner,1
+2018_general,contest_over_ballots,201,4517,2010283,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,864,863,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,201,4517,2010283,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,864,863,Attorney General,1
+2018_general,contest_over_ballots,201,4517,2010283,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,864,863,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,201,4719,2010485,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,2516,2515,Governor,1
+2018_general,contest_over_ballots,201,4719,2010485,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2516,2515,U.S. Senator,1
+2018_general,contest_over_ballots,201,4999,2010764,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1186,1185,U.S. Senator,1
+2018_general,contest_over_ballots,201,5007,2010772,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,3072,3071,Governor,1
+2018_general,contest_over_ballots,201,5338,2011103,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,762,761,Governor,1
+2018_general,contest_over_ballots,207,5441,2070002,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,294,293,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,207,5444,2070005,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,185,184,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,207,5445,2070006,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,165,164,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,207,5445,2070006,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,165,164,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,207,5445,2070006,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,165,164,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,207,5449,2070010,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,93,92,Governor,1
+2018_general,contest_over_ballots,221,5865,2210112,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,959,958,Governor,1
+2018_general,contest_over_ballots,221,5874,2210404,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,1251,1250,Lt. Governor,1
+2018_general,contest_over_ballots,221,5877,2210415,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,274,273,Governor,1
+2018_general,contest_over_ballots,227,5922,2270013,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,148,147,Land Commissioner,1
+2018_general,contest_over_ballots,227,5922,2270013,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,148,147,Lt. Governor,1
+2018_general,contest_over_ballots,227,5922,2270013,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,148,147,Attorney General,1
+2018_general,contest_over_ballots,227,5922,2270013,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,148,147,U.S. Senator,1
+2018_general,contest_over_ballots,227,5924,2270016,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,77,76,Governor,1
+2018_general,contest_over_ballots,227,5924,2270016,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,77,76,U.S. Senator,1
+2018_general,contest_over_ballots,227,5943,2270207,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,516,515,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,227,5946,2270304,1,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,242,241,U.S. Representative District 19,1
+2018_general,contest_over_ballots,227,5949,2270404,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,261,260,Agriculture Commissioner,1
+2018_general,contest_over_ballots,227,5949,2270404,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,261,260,Attorney General,1
+2018_general,contest_over_ballots,227,5949,2270404,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,261,260,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,22,21,Agriculture Commissioner,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,22,21,Land Commissioner,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,22,21,Lt. Governor,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,68bb1ea1-4cf1-4b4d-b1a0-8e5436116324,22,21,Court Of Criminal Appeals Place 8,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,22,21,Attorney General,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,22,21,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,22,21,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,22,21,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,22,21,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,227,5951,2270408,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,22,21,Comptroller,1
+2018_general,contest_over_ballots,227,5954,227208C,1,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,83,82,U.S. Representative District 19,1
+2018_general,contest_over_ballots,227,5954,227208C,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,83,82,U.S. Senator,1
+2018_general,contest_over_ballots,263,6306,2630202,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,47,46,Land Commissioner,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,22,21,Agriculture Commissioner,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,22,21,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,22,21,Land Commissioner,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,22,21,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,22,21,Governor,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,22,21,U.S. Representative District 19,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,22,21,Attorney General,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,22,21,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,22,21,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,22,21,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,22,21,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,22,21,Comptroller,1
+2018_general,contest_over_ballots,263,6308,2630302,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,22,21,U.S. Senator,1
+2018_general,contest_over_ballots,269,6339,2690003,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,36,35,U.S. Senator,1
+2018_general,contest_over_ballots,279,6401,2790008,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,939,938,Governor,1
+2018_general,contest_over_ballots,279,6401,2790008,1,True,2024-general,a41044e3-de39-42b2-9f97-5c914fcf0697,939,938,U.S. Representative District 19,1
+2018_general,contest_over_ballots,279,6401,2790008,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,939,938,U.S. Senator,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,1,0,Agriculture Commissioner,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,1,0,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,1,0,Land Commissioner,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,1,0,Lt. Governor,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,68bb1ea1-4cf1-4b4d-b1a0-8e5436116324,1,0,Court Of Criminal Appeals Place 8,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,758e3e6a-271e-4efe-a16a-62d376eabbd2,1,0,State Representative District 88,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,89fac902-f23a-4a02-a20e-8149e8dc2d00,1,0,State Senator District 31,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,1,0,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1,0,Governor,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,1,0,Attorney General,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,d39f4b0c-66c1-4a2f-b3d1-ab5809f3222c,1,0,U.S. Representative District 13,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,1,0,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,1,0,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,e415e5f2-c457-46c5-9f4b-93ebe9945965,1,0,Justice Of The Supreme Court Place 4,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,1,0,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,1,0,Comptroller,1
+2018_general,contest_over_ballots,295,6508,2950207B,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1,0,U.S. Senator,1
+2018_general,contest_over_ballots,303,6563,3030026,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,846,845,U.S. Senator,1
+2018_general,contest_over_ballots,303,6568,3030031,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,901,900,U.S. Senator,1
+2018_general,contest_over_ballots,303,6610,3030110,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2227,2226,U.S. Senator,1
+2018_general,contest_over_ballots,303,6611,3030111,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,898,897,U.S. Senator,1
+2018_general,contest_over_ballots,305,6643,3050005,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,34,33,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,305,6643,3050005,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,34,33,Land Commissioner,1
+2018_general,contest_over_ballots,305,6643,3050005,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,34,33,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,305,6643,3050005,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,34,33,Governor,1
+2018_general,contest_over_ballots,305,6643,3050005,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,34,33,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,305,6643,3050005,1,True,2024-general,e5c5101c-2017-4980-b080-bdf8560e3a7a,34,33,Court Of Criminal Appeals Place 7,1
+2018_general,contest_over_ballots,305,6643,3050005,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,34,33,Comptroller,1
+2018_general,contest_over_ballots,305,6643,3050005,1,True,2024-general,e9e2f002-84d8-49c1-8430-b55bf42cc123,34,33,State Representative District 83,1
+2018_general,contest_over_ballots,305,6643,3050005,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,34,33,U.S. Senator,1
+2018_general,contest_over_ballots,323,6803,323002E,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,169,168,U.S. Senator,1
+2018_general,contest_over_ballots,339,6941,3390024,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,986,985,Governor,1
+2018_general,contest_over_ballots,339,6943,3390026,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1385,1384,U.S. Senator,1
+2018_general,contest_over_ballots,339,6969,3390046,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1308,1307,Governor,1
+2018_general,contest_over_ballots,339,6999,3390074,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,852,851,Governor,1
+2018_general,contest_over_ballots,339,7000,3390075,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2629,2628,U.S. Senator,1
+2018_general,contest_over_ballots,339,7028,3390099,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1081,1080,Governor,1
+2018_general,contest_over_ballots,339,7029,3390100,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2011,2010,U.S. Senator,1
+2018_general,contest_over_ballots,351,7128,3510013,1,True,2024-general,40ca3201-28c2-42d3-ae35-0e7e071a9cac,440,439,U.S. Representative District 36,1
+2018_general,contest_over_ballots,355,7241,3550092A,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1027,1026,U.S. Senator,1
+2018_general,contest_over_ballots,383,7528,3830003B,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,19,18,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,383,7528,3830003B,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,19,18,Lt. Governor,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,066f779f-ab83-432f-a576-571e5c7f7452,27,26,U.S. Representative District 4,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,27,26,Agriculture Commissioner,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,40992362-6c91-4267-9b4f-4a8e9bbdcf86,27,26,Justice Of The Supreme Court Place 2,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,27,26,Land Commissioner,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,27,26,Lt. Governor,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,27,26,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,27,26,Governor,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,27,26,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,27,26,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,387,7535,3870001,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,27,26,Comptroller,1
+2018_general,contest_over_ballots,387,7554,38703-1,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,460,459,U.S. Senator,1
+2018_general,contest_over_ballots,411,7724,411003B,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,198,197,Lt. Governor,1
+2018_general,contest_over_ballots,411,7726,411004B,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,69,68,Attorney General,1
+2018_general,contest_over_ballots,431,7872,4310002A,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,74,73,Agriculture Commissioner,1
+2018_general,contest_over_ballots,431,7872,4310002A,1,True,2024-general,506f2472-d319-4b77-a0ab-3fcedd50cd73,74,73,Land Commissioner,1
+2018_general,contest_over_ballots,431,7872,4310002A,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,74,73,Comptroller,1
+2018_general,contest_over_ballots,431,7876,4310002E,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,8,7,Lt. Governor,1
+2018_general,contest_over_ballots,431,7876,4310002E,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,8,7,Attorney General,1
+2018_general,contest_over_ballots,439,7972,4391208,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1113,1112,Governor,1
+2018_general,contest_over_ballots,439,7994,4391294,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,1420,1419,Attorney General,1
+2018_general,contest_over_ballots,439,8106,4391715,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,574,573,U.S. Senator,1
+2018_general,contest_over_ballots,439,8110,4391722,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,258,257,Lt. Governor,1
+2018_general,contest_over_ballots,439,8110,4391722,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,258,257,Governor,1
+2018_general,contest_over_ballots,439,8110,4391722,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,258,257,Comptroller,1
+2018_general,contest_over_ballots,439,8274,4392643,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,466,465,Lt. Governor,1
+2018_general,contest_over_ballots,439,8274,4392643,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,466,465,U.S. Senator,1
+2018_general,contest_over_ballots,439,8292,4392721,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,1126,1125,Governor,1
+2018_general,contest_over_ballots,439,8353,4393240,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,1796,1795,U.S. Senator,1
+2018_general,contest_over_ballots,439,8382,4393363,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,468,467,U.S. Senator,1
+2018_general,contest_over_ballots,439,8502,4394069,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,1083,1082,Lt. Governor,1
+2018_general,contest_over_ballots,439,8634,4394599,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,960,959,U.S. Senator,1
+2018_general,contest_over_ballots,439,8661,4394724,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,747,746,Lt. Governor,1
+2018_general,contest_over_ballots,439,8661,4394724,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,747,746,Governor,1
+2018_general,contest_over_ballots,443,8717,4430004C,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,13,12,Governor,1
+2018_general,contest_over_ballots,443,8717,4430004C,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,13,12,U.S. Senator,1
+2018_general,contest_over_ballots,453,8986,4530366,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,2088,2087,U.S. Senator,1
+2018_general,contest_over_ballots,455,9085,4550003,1,True,2024-general,33bac87a-d19b-4ece-abb5-9b0c6ef59832,229,228,State Representative District 57,1
+2018_general,contest_over_ballots,455,9085,4550003,1,True,2024-general,8d558c84-56e9-4790-b0d2-59c73a482fc0,229,228,Justice Of The Supreme Court Place 6,1
+2018_general,contest_over_ballots,455,9086,4550004,1,True,2024-general,0c49a13d-467a-4758-b580-e7ce402f7530,144,143,Agriculture Commissioner,1
+2018_general,contest_over_ballots,455,9086,4550004,1,True,2024-general,5e6ece88-4edf-42ac-9016-3cfcb6526b74,144,143,Lt. Governor,1
+2018_general,contest_over_ballots,455,9086,4550004,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,144,143,Governor,1
+2018_general,contest_over_ballots,455,9086,4550004,1,True,2024-general,c35cfcdd-f6b1-4e2f-8270-4484ac00a11c,144,143,Attorney General,1
+2018_general,contest_over_ballots,455,9086,4550004,1,True,2024-general,d42dd149-6d33-46d4-8fe1-fde7b15e5431,144,143,Railroad Commissioner 1,1
+2018_general,contest_over_ballots,455,9086,4550004,1,True,2024-general,d7d79b11-4ecc-467b-a6a8-d599125d5e37,144,143,Court Of Criminal Appeals Presiding,1
+2018_general,contest_over_ballots,455,9086,4550004,1,True,2024-general,e1f5bb2c-8af7-415c-bf48-94c1dcde2861,144,143,State Senator District 3,1
+2018_general,contest_over_ballots,455,9086,4550004,1,True,2024-general,e667f176-abc0-40ae-b6ce-b2b61b5b20a7,144,143,Comptroller,1
+2018_general,contest_over_ballots,455,9099,4550018,1,True,2024-general,33bac87a-d19b-4ece-abb5-9b0c6ef59832,84,83,State Representative District 57,1
+2018_general,contest_over_ballots,455,9099,4550018,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,84,83,Governor,1
+2018_general,contest_over_ballots,455,9099,4550018,1,True,2024-general,bc8e3c23-debf-422e-b30c-0eb6b5e57b20,84,83,U.S. Representative District 8,1
+2018_general,contest_over_ballots,455,9099,4550018,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,84,83,U.S. Senator,1
+2018_general,contest_over_ballots,455,9100,4550019,1,True,2024-general,e1f5bb2c-8af7-415c-bf48-94c1dcde2861,660,659,State Senator District 3,1
+2018_general,contest_over_ballots,455,9101,4550020,1,True,2024-general,a1151b58-c27f-4bd4-8862-6b296991fa07,40,39,Governor,1
+2018_general,contest_over_ballots,455,9101,4550020,1,True,2024-general,bc8e3c23-debf-422e-b30c-0eb6b5e57b20,40,39,U.S. Representative District 8,1
+2018_general,contest_over_ballots,455,9101,4550020,1,True,2024-general,e1f5bb2c-8af7-415c-bf48-94c1dcde2861,40,39,State Senator District 3,1
+2018_general,contest_over_ballots,455,9101,4550020,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,40,39,U.S. Senator,1
+2018_general,contest_over_ballots,479,9339,4790275A,1,True,2024-general,f99458f6-e0a4-465d-83a7-96188163c680,337,336,U.S. Senator,1
+2018_general,contest_over_ballots,489,9444,4890002,1,True,2024-general,72c5e1d4-7cd4-42d8-8b4f-450c6e39e445,20,19,State Board Of Education District 2,1
+2018_general,contest_over_ballots,489,9444,4890002,1,True,2024-general,b080a86d-6375-4ccd-825f-e28b0529c87e,20,19,U.S. Representative District 34,1
+2020_general,ballots_over_registration,209,5519,2090435,1972,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,2911,939,Voter Data,1
+2020_general,ballots_over_registration,085,1873,0850240,290,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,3155,2865,Voter Data,1
+2020_general,ballots_over_registration,423,7772,4230001,253,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,741,488,Voter Data,1
+2020_general,ballots_over_registration,085,1885,0850252,200,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,2253,2053,Voter Data,1
+2020_general,ballots_over_registration,339,6918,3390001,177,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,3746,3569,Voter Data,1
+2020_general,ballots_over_registration,085,1646,0850013,141,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,1523,1382,Voter Data,1
+2020_general,ballots_over_registration,053,1363,0530011,138,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,559,421,Voter Data,1
+2020_general,ballots_over_registration,245,6140,2450090,82,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,126,44,Voter Data,1
+2020_general,ballots_over_registration,277,6384,277004E,18,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,1090,1072,Voter Data,1
+2020_general,ballots_over_registration,193,4194,1930005,6,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,130,124,Voter Data,1
+2020_general,ballots_over_registration,167,3920,1670412,4,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,7,3,Voter Data,1
+2020_general,ballots_over_registration,113,2613,1133501,1,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,8,7,Voter Data,1
+2020_general,ballots_over_registration,113,2721,1134051,1,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,1,0,Voter Data,1
+2020_general,ballots_over_registration,141,3513,1410183,1,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,1,0,Voter Data,1
+2020_general,ballots_over_registration,141,3514,1410184,1,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,1,0,Voter Data,1
+2020_general,ballots_over_registration,195,4209,1950007,1,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,39,38,Voter Data,1
+2020_general,ballots_over_registration,423,7845,4230082,1,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,68,67,Voter Data,1
+2020_general,ballots_over_registration,439,8405,4393446,1,True,2024-general,4d061d95-fb86-4c2c-a502-0f9268647b05,1,0,Voter Data,1
+2020_general,contest_over_ballots,041,1201,0410007,6,True,2024-general,b7fe3d1b-fbb1-40c8-b4d2-b86462e0a740,870,864,President Vice-President,3
+2022_general,ballots_over_registration,041,1292,0410097,4,True,2024-general,83626446-fa6b-491c-a39f-1e417454f593,4,0,Voter Data,1
+2022_general,ballots_over_registration,305,6643,3050005,2,True,2024-general,83626446-fa6b-491c-a39f-1e417454f593,28,26,Voter Data,1
+2022_general,ballots_over_registration,029,750,0293141,1,True,2024-general,83626446-fa6b-491c-a39f-1e417454f593,2,1,Voter Data,1
+2022_general,ballots_over_registration,041,1245,0410051,1,True,2024-general,83626446-fa6b-491c-a39f-1e417454f593,1,0,Voter Data,1
+2022_general,ballots_over_registration,121,2966,1211030,1,True,2024-general,83626446-fa6b-491c-a39f-1e417454f593,6,5,Voter Data,1
+2022_general,ballots_over_registration,187,4095,1870123,1,True,2024-general,83626446-fa6b-491c-a39f-1e417454f593,1,0,Voter Data,1
+2022_general,ballots_over_registration,201,4634,2010400,1,True,2024-general,83626446-fa6b-491c-a39f-1e417454f593,1,0,Voter Data,1
+2022_general,ballots_over_registration,201,5026,2010791,1,True,2024-general,83626446-fa6b-491c-a39f-1e417454f593,1,0,Voter Data,1
+2022_general,ballots_over_registration,439,8040,4391455,1,True,2024-general,83626446-fa6b-491c-a39f-1e417454f593,1,0,Voter Data,1
+2022_general,contest_over_ballots,041,1201,0410007,6,True,2024-general,8af16027-7a9c-482f-a19b-ba0710f4c43b,718,712,Governor,3
+2022_general,contest_over_ballots,041,1201,0410007,2,True,2024-general,943abe42-a484-4c0d-9eb5-20db707e2574,714,712,Lt. Governor,3
+2022_general,contest_over_ballots,041,1201,0410007,1,True,2024-general,cef5e842-a657-4905-9eaa-d4a8c618045c,713,712,Attorney General,3
+2024_general,ballots_over_registration,029,343,0291090,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,1,0,Voter Data,1
+2024_general,ballots_over_registration,029,573,0292157,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,1,0,Voter Data,1
+2024_general,ballots_over_registration,029,788,0293179,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,1,0,Voter Data,2
+2024_general,ballots_over_registration,029,1010,0294196,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,2,1,Voter Data,1
+2024_general,ballots_over_registration,113,2381,1132403,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,2,1,Voter Data,1
+2024_general,ballots_over_registration,201,5068,2010833,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,1,0,Voter Data,1
+2024_general,ballots_over_registration,201,5185,2010950,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,1,0,Voter Data,1
+2024_general,ballots_over_registration,201,5359,2011124,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,1,0,Voter Data,1
+2024_general,ballots_over_registration,329,6875,329101A,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,1,0,Voter Data,1
+2024_general,ballots_over_registration,439,8032,4391434,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,1,0,Voter Data,2
+2024_general,ballots_over_registration,439,8636,4394604,1,True,2024-general,7588a5d7-d29d-4abb-8520-44b2fa422f93,2,1,Voter Data,2
+2024_general,contest_over_ballots,041,1221,0410027,363,True,2024-general,64baf1b2-8935-481e-b979-96f7b232128c,2814,2451,President Vice-President,1
+2024_general,contest_over_ballots,041,1221,0410027,358,True,2024-general,de57af43-70b6-4d1a-9141-8aa03ad7daf1,2809,2451,U.S. Senator,1
+2024_general,contest_over_ballots,041,1221,0410027,322,True,2024-general,55b308a3-04d2-470f-a6be-ed663d290a5d,2773,2451,U.S. Representative District 10,1
+2024_general,contest_over_ballots,041,1221,0410027,294,True,2024-general,0ee8e5cf-aba8-40dc-a784-a30f5d850770,2745,2451,Justice Of The Supreme Court Place 2,1
+2024_general,contest_over_ballots,041,1221,0410027,290,True,2024-general,a256882c-88bf-47b0-a6ec-1392ff639e1e,2741,2451,Railroad Commissioner 1,1
+2024_general,contest_over_ballots,041,1221,0410027,287,True,2024-general,1f95c660-65a4-4a6c-8149-6a171539eb4b,2738,2451,Court Of Criminal Appeals Presiding,1
+2024_general,contest_over_ballots,041,1221,0410027,287,True,2024-general,4fd87587-c1a6-4c00-a33e-6c99ca66c3a3,2738,2451,Justice Of The Supreme Court Place 4,1
+2024_general,contest_over_ballots,041,1221,0410027,283,True,2024-general,1953f211-b5af-4904-a587-03ce1993219a,2734,2451,Justice Of The Supreme Court Place 6,1
+2024_general,contest_over_ballots,041,1221,0410027,282,True,2024-general,df6e420f-47a8-406e-a115-53f6a1527524,2733,2451,Court Of Criminal Appeals Place 7,1
+2024_general,contest_over_ballots,041,1221,0410027,272,True,2024-general,803394ca-dcd2-4d66-a304-53bb91bccbc6,2723,2451,Court Of Criminal Appeals Place 8,1
+2024_general,contest_over_ballots,041,1201,0410007,19,True,2024-general,de57af43-70b6-4d1a-9141-8aa03ad7daf1,1030,1011,U.S. Senator,3
+2024_general,contest_over_ballots,041,1201,0410007,16,True,2024-general,64baf1b2-8935-481e-b979-96f7b232128c,1027,1011,President Vice-President,3
+2024_general,contest_over_ballots,041,1275,0410081,8,True,2024-general,64baf1b2-8935-481e-b979-96f7b232128c,63,55,President Vice-President,1
+2024_general,contest_over_ballots,041,1275,0410081,7,True,2024-general,de57af43-70b6-4d1a-9141-8aa03ad7daf1,62,55,U.S. Senator,1
+2024_general,contest_over_ballots,041,1275,0410081,3,True,2024-general,55b308a3-04d2-470f-a6be-ed663d290a5d,58,55,U.S. Representative District 10,1
+2024_general,contest_over_ballots,041,1201,0410007,2,True,2024-general,55b308a3-04d2-470f-a6be-ed663d290a5d,1013,1011,U.S. Representative District 10,3
+2024_general,contest_over_ballots,041,1275,0410081,2,True,2024-general,0ee8e5cf-aba8-40dc-a784-a30f5d850770,57,55,Justice Of The Supreme Court Place 2,1
+2024_general,contest_over_ballots,041,1275,0410081,2,True,2024-general,1953f211-b5af-4904-a587-03ce1993219a,57,55,Justice Of The Supreme Court Place 6,1
+2024_general,contest_over_ballots,041,1275,0410081,2,True,2024-general,1f95c660-65a4-4a6c-8149-6a171539eb4b,57,55,Court Of Criminal Appeals Presiding,1
+2024_general,contest_over_ballots,041,1275,0410081,2,True,2024-general,4fd87587-c1a6-4c00-a33e-6c99ca66c3a3,57,55,Justice Of The Supreme Court Place 4,1

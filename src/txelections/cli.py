@@ -272,12 +272,13 @@ def main():
     audit_cmd.add_argument('packages', nargs='*')
     audit_cmd.add_argument('--output', type=Path, default=Path('reports/audit'))
     audit_cmd.add_argument('--reconcile', action='store_true')
+    audit_cmd.add_argument('--compare-raw', action='store_true')
     audit_cmd.add_argument('--strict', action='store_true')
     args=p.parse_args()
     if args.command == 'audit':
         from .audit import audit
         raise SystemExit(audit(args.data_dir, args.output, args.packages, strict=args.strict,
-                               include_reconciliation=args.reconcile))
+                               include_reconciliation=args.reconcile, compare_raw=args.compare_raw))
     if args.command == 'status':
         status(args.data_dir, args.packages)
         return

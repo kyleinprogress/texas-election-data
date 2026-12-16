@@ -139,9 +139,15 @@ def write_reports(out, report):
         'reconciliation': ('reconciliation', 'election,metric,status,official,imported,difference,percent_difference,source_url,retrieved_at'),
         'geography-comparison': ('geography', 'earlier,later,matching_pairs,added_pairs,removed_pairs'),
         'county-turnout': ('county_turnout', 'election,county,registered,ballots,turnout_pct'),
+        'source-comparison': ('source_comparison', 'election,resource_id,status,raw_rows,published_rows,raw_only,published_only'),
+        'turnout-flags': ('turnout_flags', 'election,flag,county,vtdkey,cntyvtd,excess,raw_confirmed'),
+        'outlier-summary': ('outlier_summary', 'election,flag,records,excess,maximum,one_to_three,raw_confirmed,recurring_vtds'),
+        'outlier-counties': ('outlier_counties', 'election,flag,county,records,excess'),
         'statewide-contests': ('statewide_contests', 'election,contest,votes,ballots_minus_votes'),
     }
     for name, (key, defaults) in exports.items():
+        if key not in report:
+            continue
         rows = report[key]
         fields = list(dict.fromkeys(defaults.split(',') + [field for row in rows for field in row]))
         with (out/f'{name}.csv').open('w', newline='') as stream:
@@ -167,6 +173,16 @@ def write_reports(out, report):
     lines.extend(f"- {c['election'] or 'Database'} · **{c['status']}** · {c['description']} "
                  f"({c.get('count', c.get('error', 'see JSON'))})"
                  for c in report['checks'] if c['status'] != 'PASS')
+    if 'source_comparison' in report:
+        counts = Counter(r['status'] for r in report['source_comparison'])
+        lines.extend(['', '## Raw TLC comparison', '',
+                      f'Checksum and record comparison outcomes: {dict(sorted(counts.items()))}.',
+                      'See turnout-flags.csv for affected VTDs and outlier-counties.csv for concentration.'])
+        lines.extend(f"- {r['election']} · {r['flag']} · {r['records']} flags, {r['excess']} summed excess, "
+                     f"maximum {r['maximum']}, {r['one_to_three']} of size 1–3, "
+                     f"{r['raw_confirmed']} confirmed in raw files."
+                     for r in report['outlier_summary'])
+        lines.extend(['', 'Contest excesses sum across contest/VTD pairs and are not unique ballots.'])
     lines.extend(['', '## Official reconciliation', ''])
     lines.extend(f"- {r['election']} · {str(r.get('contest') or r['metric']).replace('|', ' / ')} · {r['status']} · "
                  f"official {r.get('official')}, imported {r.get('imported')}, "
@@ -242,7 +258,7 @@ def reconcile(db, out, summary, contests, enabled):
                    explanation='Review source definitions and allocation before attributing any difference.')
 
 
-def audit(root, out, elections, *, strict=False, include_reconciliation=False):
+def audit(root, out, elections, *, strict=False, include_reconciliation=False, compare_raw=False):
     database = root/'processed'/'elections.duckdb'
     report = dict(schema_version=1, audited_at=datetime.now(timezone.utc).isoformat(),
                   database=dict(path=str(database), bytes=database.stat().st_size if database.exists() else None),
@@ -380,6 +396,10 @@ def audit(root, out, elections, *, strict=False, include_reconciliation=False):
                 comparison = collect(later, 'geography_comparison', lambda: compare(db, earlier, later), None)
                 if comparison:
                     report['geography'].append(comparison)
+            if compare_raw:
+                from .source_audit import compare_sources
+                collect(None, 'raw_comparison', lambda: compare_sources(
+                    db, root, [e for e in selected if e in available], report), None)
     except (duckdb.Error, OSError) as exc:
         checks.append(finding(None, 'database_unavailable', 'Database unavailable', 'FAIL', 'critical', error=str(exc)))
 
