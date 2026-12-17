@@ -1,0 +1,110 @@
+{
+  "vintage": "2024-general",
+  "source": "https://data.capitol.texas.gov/dataset/vtds/resource/906f47e4-4e39-4156-b1bd-4969be0b2780",
+  "archive_url": "https://data.capitol.texas.gov/dataset/4d8298d0-d176-4c19-b174-42837027b73e/resource/906f47e4-4e39-4156-b1bd-4969be0b2780/download/vtds_24pg.zip",
+  "sha256": "4adf61b5d97bdc7b307fc07f8eac4425782f1dbef07ee4de0734375c1d4b8aed",
+  "comparison_code": "three-digit CNTY FIPS + VTD",
+  "boundary_features": 9712,
+  "duplicate_boundary_keys": [],
+  "duplicate_boundary_codes": [],
+  "datasets": [
+    {
+      "table": "turnout",
+      "election": "2018_general",
+      "vintage": "2024-general",
+      "identifiers": 9712,
+      "matched": 9712,
+      "missing_keys": [],
+      "conflicting_codes": [],
+      "boundary_only_count": 0,
+      "boundary_only": [],
+      "status": "PASS"
+    },
+    {
+      "table": "turnout",
+      "election": "2020_general",
+      "vintage": "2024-general",
+      "identifiers": 9712,
+      "matched": 9712,
+      "missing_keys": [],
+      "conflicting_codes": [],
+      "boundary_only_count": 0,
+      "boundary_only": [],
+      "status": "PASS"
+    },
+    {
+      "table": "turnout",
+      "election": "2022_general",
+      "vintage": "2024-general",
+      "identifiers": 9712,
+      "matched": 9712,
+      "missing_keys": [],
+      "conflicting_codes": [],
+      "boundary_only_count": 0,
+      "boundary_only": [],
+      "status": "PASS"
+    },
+    {
+      "table": "turnout",
+      "election": "2024_general",
+      "vintage": "2024-general",
+      "identifiers": 9712,
+      "matched": 9712,
+      "missing_keys": [],
+      "conflicting_codes": [],
+      "boundary_only_count": 0,
+      "boundary_only": [],
+      "status": "PASS"
+    },
+    {
+      "table": "results",
+      "election": "2018_general",
+      "vintage": "2024-general",
+      "identifiers": 9712,
+      "matched": 9712,
+      "missing_keys": [],
+      "conflicting_codes": [],
+      "boundary_only_count": 0,
+      "boundary_only": [],
+      "status": "PASS"
+    },
+    {
+      "table": "results",
+      "election": "2020_general",
+      "vintage": "2024-general",
+      "identifiers": 9712,
+      "matched": 9712,
+      "missing_keys": [],
+      "conflicting_codes": [],
+      "boundary_only_count": 0,
+      "boundary_only": [],
+      "status": "PASS"
+    },
+    {
+      "table": "results",
+      "election": "2022_general",
+      "vintage": "2024-general",
+      "identifiers": 9712,
+      "matched": 9712,
+      "missing_keys": [],
+      "conflicting_codes": [],
+      "boundary_only_count": 0,
+      "boundary_only": [],
+      "status": "PASS"
+    },
+    {
+      "table": "results",
+      "election": "2024_general",
+      "vintage": "2024-general",
+      "identifiers": 9712,
+      "matched": 9712,
+      "missing_keys": [],
+      "conflicting_codes": [],
+      "boundary_only_count": 0,
+      "boundary_only": [],
+      "status": "PASS"
+    }
+  ],
+  "missing_turnout_elections": [],
+  "status": "PASS"
+}

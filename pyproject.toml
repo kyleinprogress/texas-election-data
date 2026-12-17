@@ -2,7 +2,15 @@
 name = "texas-election-data"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["duckdb>=1.2,<2", "requests>=2.32,<3"]
+dependencies = [
+    "duckdb>=1.2,<2",
+    "geopandas>=1.1,<2",
+    "pyarrow>=18",
+    "pyogrio>=0.10,<1",
+    "pyshp>=3,<4",
+    "requests>=2.32,<3",
+    "shapely>=2.1,<3",
+]
 [project.scripts]
 txelections = "txelections.cli:main"
 [dependency-groups]

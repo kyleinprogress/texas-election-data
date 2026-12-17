@@ -274,7 +274,29 @@ def main():
     audit_cmd.add_argument('--reconcile', action='store_true')
     audit_cmd.add_argument('--compare-raw', action='store_true')
     audit_cmd.add_argument('--strict', action='store_true')
+    boundaries = sub.add_parser('verify-boundaries', help='check 2024 TLC boundary identifiers')
+    boundaries.add_argument('--archive', type=Path)
+    boundaries.add_argument('--output', type=Path, default=Path('reports/geography/vtd-2024.json'))
+    geo = sub.add_parser('geo', help='download, build, and audit 2024 geography')
+    geo.add_argument('action', choices=['download', 'build', 'validate', 'sync'])
+    geo.add_argument('--strict', action='store_true', help='fail on spatial warnings')
     args=p.parse_args()
+    if args.command == 'geo':
+        from .spatial import run_geo
+        import duckdb
+        try:
+            result = run_geo(args.data_dir, args.action, args.strict)
+        except (OSError, ValueError, duckdb.Error, requests.RequestException) as exc:
+            geo.exit(1, f'Spatial {args.action} failed: {exc}\n')
+        raise SystemExit(result)
+    if args.command == 'verify-boundaries':
+        from .geography import verify_boundaries
+        archive = args.archive or args.data_dir/'geography'/'2024-general'/'vtds_24pg.zip'
+        try:
+            result = verify_boundaries(args.data_dir/'processed'/'elections.duckdb', archive, args.output)
+        except (OSError, ValueError, KeyError) as exc:
+            boundaries.exit(1, f'Boundary verification failed: {exc}\n')
+        raise SystemExit(result)
     if args.command == 'audit':
         from .audit import audit
         raise SystemExit(audit(args.data_dir, args.output, args.packages, strict=args.strict,

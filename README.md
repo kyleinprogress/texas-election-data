@@ -114,3 +114,75 @@ match exactly. `turnout-flags.csv` identifies affected VTDs and contests, and
 the outlier CSVs summarize magnitude, county concentration, and recurrence.
 [Source discrepancy findings](reports/audit/source-discrepancies.md) document
 the current four-election comparison.
+
+## Verify 2024 VTD boundary identifiers
+
+Download the official [TLC 2024 primary and general VTD shapefile archive](
+https://data.capitol.texas.gov/dataset/vtds/resource/906f47e4-4e39-4156-b1bd-4969be0b2780)
+to `data/geography/2024-general/vtds_24pg.zip`, then run:
+
+```sh
+uv run txelections verify-boundaries
+```
+
+The verifier reads DuckDB and the archive without modifying either. The JSON
+report records the archive SHA-256, duplicate boundary identifiers, and
+per-election coverage and conflicts. Use `--archive` and `--output` to
+override the paths. It verifies only rows labeled `2024-general`. Turnout
+must cover every boundary. Results may cover a subset, but every result
+identifier must match. The join key is `VTDKEY`. For the secondary comparison,
+the verifier constructs the election code from the shapefile's three-digit
+county FIPS (`CNTY`) and `VTD`. The shapefile's own `CNTYVTD` uses its
+internal `CNTYKEY`. This check confirms identifier alignment and feature
+counts. Geometry validity, overlaps, and coordinate systems require separate
+spatial checks.
+
+## Spatial ingestion
+
+```sh
+uv run txelections geo download
+uv run txelections geo build
+uv run txelections geo validate
+uv run txelections geo sync
+```
+
+The sources are the TLC 2024 VTD archive and the Census Bureau 2024 TIGER/Line
+county archive, filtered to Texas. ZIPs are reused from
+`data/geography/2024-general/`. URL, checksum, vintage and source CRS are
+recorded in `data/processed/geography/provenance.json` and DuckDB.
+Use `geo sync` for download and build together. Validation reruns spatial
+checks on the exported full-resolution analytical geometries and checks
+the derivative identifiers, CRS and geometry. Add `--strict` to fail on
+warnings. Missing keys, missing counties and unusable geometries fail a build.
+
+Each layer has a source CRS GeoParquet, a full-resolution EPSG:5070 analytical
+GeoParquet, a full-resolution EPSG:4326 GeoParquet and a simplified EPSG:4326
+GeoParquet. Source geometry is preserved. When a polygon is invalid, the
+audit records any polygon repair used in the derivatives. Simplification
+starts at 25 meters in EPSG:5070, using coverage simplification where source
+coverage permits it and per-feature topology preservation otherwise.
+The latter does not guarantee that shared edges remain coincident.
+
+`spatial-audit.json` lists source and derivative geometry defects, repairs,
+overlapping polygon pairs, VTD area outside the assigned Census county and
+county area not covered by assigned VTDs. Area checks use a 1 m² reporting
+threshold in EPSG:5070. TLC and Census boundaries come from different sources.
+Coverage and containment warnings measure those differences, including at
+shorelines. They do not establish an election allocation error.
+
+Open `data/processed/geography/spatial.duckdb` for
+`geography.vtd`, `geography.county`, and `geography.provenance`.
+The first build may need network access to install DuckDB Spatial.
+Use `LOAD spatial` for spatial SQL. To join from the geography database:
+
+```sql
+LOAD spatial;
+ATTACH 'data/processed/elections.duckdb' AS elections (READ_ONLY);
+SELECT t.package, t.vtdkey, t.ballots, ST_Area(v.geometry) AS square_meters
+FROM elections.main.turnout AS t
+JOIN geography.vtd AS v
+  ON v.geography_vintage = t.vintage AND v.vtdkey = t.vtdkey;
+```
+
+For QGIS, open the full-resolution `vtd-4326.parquet` or
+`county-4326.parquet` in the same output directory.
