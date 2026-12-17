@@ -280,7 +280,22 @@ def main():
     geo = sub.add_parser('geo', help='download, build, and audit 2024 geography')
     geo.add_argument('action', choices=['download', 'build', 'validate', 'sync'])
     geo.add_argument('--strict', action='store_true', help='fail on spatial warnings')
+    demographics = sub.add_parser('demographics', help='acquire and validate 2020 Census population')
+    demographics.add_argument('action', choices=['discover', 'download', 'build', 'validate', 'sync', 'status'])
+    demographics.add_argument('--output', type=Path, default=Path('reports/demographics'))
+    demographics.add_argument('--refresh', action='store_true')
+    demographics.add_argument('--delay', type=delay_seconds, default=1.0)
+    demographics.add_argument('--strict', action='store_true')
     args=p.parse_args()
+    if args.command == 'demographics':
+        import duckdb
+        from zipfile import BadZipFile
+        from .demographics import run
+        try:
+            result = run(args.data_dir, args.action, args.output, args.refresh, args.delay, args.strict)
+        except (OSError, ValueError, KeyError, duckdb.Error, requests.RequestException, BadZipFile) as exc:
+            demographics.exit(1, f'Demographics {args.action} failed: {exc}\n')
+        raise SystemExit(result)
     if args.command == 'geo':
         from .spatial import run_geo
         import duckdb

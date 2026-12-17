@@ -1,0 +1,11 @@
+status,description,vtdkey,source_label,boundary_label,source_cntyvtd,county_fips
+WARN,"Source VTD label differs; VTDKEY, county and TLC CNTYVTD agree",2020,3-Mar,03-3,5503-3,48109
+WARN,"Source VTD label differs; VTDKEY, county and TLC CNTYVTD agree",2021,5-Mar,03-5,5503-5,48109
+WARN,"Source VTD label differs; VTDKEY, county and TLC CNTYVTD agree",3996,6-Apr,04/6,8904/6,48177
+WARN,"Source VTD label differs; VTDKEY, county and TLC CNTYVTD agree",7553,4-Feb,02-4,19402-4,48387
+WARN,"Source VTD label differs; VTDKEY, county and TLC CNTYVTD agree",7554,1-Mar,03-1,19403-1,48387
+WARN,"Source VTD label differs; VTDKEY, county and TLC CNTYVTD agree",7555,4-Mar,03-4,19403-4,48387
+WARN,"Source VTD label differs; VTDKEY, county and TLC CNTYVTD agree",7588,1-Apr,04-1,19704-1,48393
+WARN,"Source VTD label differs; VTDKEY, county and TLC CNTYVTD agree",7589,2-Apr,04-2,19704-2,48393
+NOT_VERIFIED,Block-level source assignment not present in the selected inputs,,,,,
+NOT_APPLICABLE,No ACS estimates or margins of error in the decennial build,,,,,

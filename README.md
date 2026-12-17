@@ -186,3 +186,53 @@ JOIN geography.vtd AS v
 
 For QGIS, open the full-resolution `vtd-4326.parquet` or
 `county-4326.parquet` in the same output directory.
+
+## Census demographic baseline
+
+Build the geography layer first. Then run:
+
+```sh
+uv run txelections demographics discover
+uv run txelections demographics sync
+uv run txelections demographics status
+uv run txelections demographics validate
+uv run txelections demographics validate --strict
+```
+
+`download` acquires the recommended pair of sources. `build` uses cached
+archives only. `--refresh` retrieves new copies and retains previous source
+payloads by SHA-256. Use `--delay SECONDS` for request pacing and `--output
+PATH` for the reports directory. Both sources are required to publish a
+build. No API key is needed for these downloads.
+
+The standalone database in `data/processed/demographics/demographics.duckdb`
+contains dataset and variable metadata, source observations, coverage,
+quality flags, and VTD and county population summaries in the
+`demographics` schema. Parquet exports cover VTD population and long-form
+VTD and county counts. A separate manifest records source URLs, checksums,
+and the April 1, 2020 observation date. The population source uses TLC 2024
+VTD geography and the county reference uses 2020 Census geography.
+
+Population, voting-age population, and race and ethnicity measures are
+available at VTD level; housing occupancy and additional race breakouts
+are retained at Census county and state resolution. Under-18 values in
+the summary are derived by subtraction. TLC race and ethnicity categories
+can overlap. VAP is separate from CVAP, registered voters, and turnout.
+The estimates/MOE columns are reserved for later sources; the current
+decennial counts have no sampling MOE. Source counts reflect Census
+disclosure avoidance.
+
+Eight TLC source display labels differ from the verified boundary labels.
+Their VTDKEY, county FIPS, and source CNTYVTD all agree. Both labels are
+preserved and the boundary label is used as canonical text. Strict
+validation returns 1 for warnings as well as structural failures.
+See the [audit](reports/demographics/demographic-data-report.md),
+[source inventory](docs/research/demographic-sources.md), and
+[alignment decision](docs/adr/0001-demographic-geographic-alignment.md).
+
+See [example queries](sql/examples.sql) for attaching all three databases.
+To add an observation period or source, add a versioned source descriptor
+and parser, explicit variable IDs and universes, and source-specific
+validation fixtures. Keep reference totals, target geography and
+measurement types distinct. Extend the acquisition selection before
+treating an additional vintage as supported.
