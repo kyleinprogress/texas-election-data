@@ -1,0 +1,5 @@
+election_id,geography_vintage,election_date,election_year,election_type,election_cycle,metadata_source,published_resources,imported_resources,expected_vtds,reporting_vtds,coverage_status,demographic_vtds,zero_population_vtds
+2018_general,2024-general,2018-11-06,2018,general,midterm,https://elections.sos.state.tx.us/elchist331_state.htm,429,425,9712,9712,complete,9712,322
+2020_general,2024-general,2020-11-03,2020,general,presidential,https://www.sos.texas.gov/elections/research-election-data/voter-registration-and-turnout-figures,348,348,9712,9712,complete,9712,322
+2022_general,2024-general,2022-11-08,2022,general,midterm,https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY03FINAL.HTM,449,447,9712,9712,complete,9712,322
+2024_general,2024-general,2024-11-05,2024,general,presidential,https://www.archives.gov/files/electoral-college/2024/ascertainment-texas.pdf#page=2,317,315,9712,9712,complete,9712,322

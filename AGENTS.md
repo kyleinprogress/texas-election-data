@@ -8,3 +8,10 @@ Retain published estimates and margins of error at their source geography
 unless a defensible transfer is documented. Preserve zero counts and
 missing or suppressed values distinctly. Never infer CVAP from VAP or
 individual voting behavior from aggregate demographics.
+
+Build analytics from read-only published source databases. Use exact
+election/resource/column identities for reviewed metadata and comparison
+overrides. Aggregate counts before computing ratios. Scope quality flags
+to the affected metric or source, retain unknown metadata, and keep
+official references distinct from TLC-derived totals. Keep geometry in its
+published layer and carry demographic observation dates into all context.

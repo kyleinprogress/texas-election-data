@@ -286,7 +286,20 @@ def main():
     demographics.add_argument('--refresh', action='store_true')
     demographics.add_argument('--delay', type=delay_seconds, default=1.0)
     demographics.add_argument('--strict', action='store_true')
+    analytics = sub.add_parser('analytics', help='build, validate and export the unified analytical layer')
+    analytics.add_argument('action', choices=['build','validate','export','status','sync','metrics','comparisons','benchmark'])
+    analytics.add_argument('--reports', type=Path, default=Path('reports'))
+    analytics.add_argument('--output', type=Path, default=Path('reports/analytics'))
+    analytics.add_argument('--strict', action='store_true', help='also check audit and export fingerprints during validation')
     args=p.parse_args()
+    if args.command == 'analytics':
+        import duckdb
+        from .analytics import run
+        try:
+            result = run(args.data_dir, args.action, args.reports, args.output, args.strict)
+        except (OSError, ValueError, KeyError, duckdb.Error) as exc:
+            analytics.exit(1, f'Analytics {args.action} failed: {exc}\n')
+        raise SystemExit(result)
     if args.command == 'demographics':
         import duckdb
         from zipfile import BadZipFile

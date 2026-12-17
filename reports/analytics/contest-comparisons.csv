@@ -1,0 +1,5 @@
+comparison_id,baseline_election,comparison_election,geography_vintage,same_cycle,is_default,classification,baseline_contest,comparison_contest,comparison_group,contest_compatibility
+2018_general--2022_general,2018_general,2022_general,2024-general,True,True,comparable_with_limitations,2018_general:5e6ece88-4edf-42ac-9016-3cfcb6526b74,2022_general:943abe42-a484-4c0d-9eb5-20db707e2574,tx-lt-governor,reviewed_same_office_and_seat
+2018_general--2022_general,2018_general,2022_general,2024-general,True,True,comparable_with_limitations,2018_general:a1151b58-c27f-4bd4-8862-6b296991fa07,2022_general:8af16027-7a9c-482f-a19b-ba0710f4c43b,tx-governor,reviewed_same_office_and_seat
+2018_general--2024_general,2018_general,2024_general,2024-general,False,False,descriptive_cross_cycle,2018_general:f99458f6-e0a4-465d-83a7-96188163c680,2024_general:de57af43-70b6-4d1a-9141-8aa03ad7daf1,tx-class-1,reviewed_same_office_and_seat
+2020_general--2024_general,2020_general,2024_general,2024-general,True,True,comparable_with_limitations,2020_general:b7fe3d1b-fbb1-40c8-b4d2-b86462e0a740,2024_general:64baf1b2-8935-481e-b979-96f7b232128c,tx-presidential,reviewed_same_office_and_seat

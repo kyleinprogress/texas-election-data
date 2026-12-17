@@ -1,0 +1,7 @@
+comparison_id,baseline_election,comparison_election,geography_vintage,same_cycle,is_default,classification
+2018_general--2020_general,2018_general,2020_general,2024-general,False,True,descriptive_cross_cycle
+2018_general--2022_general,2018_general,2022_general,2024-general,True,True,comparable_with_limitations
+2018_general--2024_general,2018_general,2024_general,2024-general,False,False,descriptive_cross_cycle
+2020_general--2022_general,2020_general,2022_general,2024-general,False,True,descriptive_cross_cycle
+2020_general--2024_general,2020_general,2024_general,2024-general,True,True,comparable_with_limitations
+2022_general--2024_general,2022_general,2024_general,2024-general,False,True,descriptive_cross_cycle

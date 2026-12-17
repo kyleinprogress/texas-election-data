@@ -236,3 +236,38 @@ and parser, explicit variable IDs and universes, and source-specific
 validation fixtures. Keep reference totals, target geography and
 measurement types distinct. Extend the acquisition selection before
 treating an additional vintage as supported.
+
+## Unified analytical layer
+
+```sh
+uv run txelections analytics sync
+uv run txelections analytics validate --strict
+uv run txelections analytics export
+uv run txelections analytics metrics
+uv run txelections analytics comparisons
+uv run txelections analytics status
+uv run txelections analytics benchmark
+```
+
+Build election, geography and demographics first. `analytics build` validates
+a standalone snapshot without exporting. `sync` also writes Parquet and runs
+ten representative queries. Source databases are read-only and no network is
+needed. `--reports` selects the audit input directory and `--output` selects
+the analytical report directory. The default output data is
+`data/processed/analytics/`. Audit reports are under `reports/analytics/`.
+
+The [analytical ADR](docs/adr/0002-analytical-layer.md) explains the snapshot
+and comparison boundaries. See the [data dictionary](docs/analytics/data-dictionary.md),
+[metric registry](docs/analytics/metric-definitions.md),
+[comparison rules](docs/analytics/contest-comparisons.md),
+[quality model](docs/analytics/data-quality.md), and
+[frontend contract](docs/analytics/frontend-data-contract.md).
+
+Benchmark times include query execution and Arrow materialization. The first
+run and best of the next two runs are measured in the same process. The first
+run does not flush operating-system caches. Database and export sizes and
+environment information accompany the report.
+
+Run [SQL examples](sql/analytics-examples.sql) against `analytics.duckdb` or
+run the [Python example](examples/analytical_query.py) from the repository
+root with `uv run python examples/analytical_query.py`.

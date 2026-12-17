@@ -1,0 +1,11 @@
+query,view,parameters,first_ms,best_warm_ms,rows,approximate_bytes,target_ms
+statewide turnout,statewide_election_summary,[],6.573,6.628,4,1804,250
+county turnout change,turnout_change,['2020_general--2024_general'],10.734,8.39,254,82494,500
+VTD turnout map,vtd_election_summary,['2024_general'],5.494,4.28,9712,1609871,1000
+VTD turnout change,turnout_change,['2020_general--2024_general'],15.003,16.257,9712,3114017,1000
+statewide candidate totals,statewide_contest_results,['2024_general:64baf1b2-8935-481e-b979-96f7b232128c'],9.458,10.968,5,3338,250
+VTD candidate shares,vtd_contest_results,['2024_general:64baf1b2-8935-481e-b979-96f7b232128c'],535.009,522.107,48560,19218155,1000
+county VTD drilldown,vtd_election_summary,"['2024_general', '48041']",6.1,3.903,109,18086,500
+single VTD history,vtd_election_summary,[1201],2.155,1.69,4,671,250
+demographic context,demographic_context,['2024_general'],14.914,17.104,9712,2974555,1000
+quality lookup,data_quality,"[1201, '48041']",4.436,2.51,61,21911,250
